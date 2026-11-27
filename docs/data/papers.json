@@ -326023,6 +326023,618 @@
         "category": "Method",
         "modality": "Image"
       }
+    },
+    {
+      "id": "solve-vision-with-code-coding-agents-are-stronger-visual-reasoners-than-video-mo",
+      "arxiv_id": "2611.34813",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "abstract": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditions. We therefore pose the same tasks, with identical inputs, output specification and evaluator, to both media: rather than denoising pixels, a coding agent writes a program that renders the answer video, which an unmodified rule-based evaluator scores. On VBVR-Pro-Bench (Xu et al., 2026), a 500-instance suite spanning five cognitive categories with symbolic ground truth, the agent receives the same first frame and prompt as the video model, with no access to ground truth, metadata or generation models, and one attempt per instance. Three closed-model agents (Codex with gpt-6-astra, Claude Code with Fable 5.1 and Gemini CLI with Gemini 3.1 Pro) score 0.923, 0.894 and 0.893, each more than 0.22 above the strongest video model. Among 23 runnable open-weight models, the best, GLM-5, reaches 0.572, above all video models except the RL-trained one. Together, we show that for tasks whose solutions can be computed from a first frame and a prompt, program synthesis is currently a substantially more reliable route to visual reasoning than video generation. We further distinguish depictive programs, which navigate the image to recover a transferable scheme, from propositional programs, which operate on hard-coded values, revealing how visual reasoning unfolds in agent-written programs and what it implies for its nature of reasoning in general.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34813",
+      "code": "",
+      "notes": "",
+      "authors": "Dezhi Luo, Fengyuan Yu, Haotian Zhang, Zehong Zhao, Ran Ji et al.",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "make-the-adversary-spend-more-stateful-deception-as-a-cost-exchange-primitive-fo",
+      "arxiv_id": "2611.34770",
+      "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
+      "abstract": "Large language models (LLMs) are transforming the economics of intrusion by reducing the attacker's cost to scan and adapt, while tempting defenders into unbounded compute. We argue that cyber deception should be judged by the cost exchange it imposes, not by realism or detection, and that the primitive making that exchange favorable is adversary-specific persistent state. Rather than a honeypot that resets or merges sessions, each recognized adversary re-enters the world it believes it has compromised, kept coherent with its own past actions and isolated from every other adversary, while the language model acts only as a constrained renderer of explicit state, never as its store. We formalize the trade-off as a Deception Exchange Rate (DER), relating mission-weighted adversary effort burned to defender resources spent, and instantiate it in an SSH honeypot pairing Cowrie with a local LLM. In this paper, we focus on the defender-side evaluation of that exchange, while specifying, but not yet measuring, per-adversary state and the adversary side of the DER. Across five open-weight models, deterministic-layer and prompt optimizations cut per-session defender cost by around 63% against a naive all-LLM decoy.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34770",
+      "code": "",
+      "notes": "",
+      "authors": "Alessandro Cantelli-Forti, Isabella Marasco, Hosam Alamleh, Giada Boschi, Michele Colajanni",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "one-model-many-modes-evolving-system-prompt-ensembles-for-creative-generation",
+      "arxiv_id": "2611.34760",
+      "title": "One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation",
+      "abstract": "Preference-aligned LLMs can exhibit mode collapse, concentrating their output distributions around a narrow set of high-reward responses. This limits creative generation, which requires quality, novelty, and diversity. Existing test-time methods often emphasize diversity, giving less attention to whether individual responses are both high-quality and novel. This distinction matters in practical use, where users may seek a single compelling, original response. We formalize creative generation as a multi-objective distributional optimization problem and introduce SEPO, a training-free framework for System Prompt Ensemble Optimization. The framework combines prompt evolution with greedy max-min selection to identify behaviorally distinct system prompts under a quality constraint, then uniformly samples one prompt per response at inference time. Across four creative generation tasks with increasing quality requirements and three open-weight models, SEPO ranks first in 8 of 12 settings on the harmonic mean of quality, diversity, and novelty, while no baseline leads in more than two. On average, it raises LLM-judged diversity from 1.92 to 3.43 and novelty from 1.00 to 3.34 over base sampling (1-5 scale), with quality decreasing from 3.72 to 3.30. We further show that expanding the optimized ensemble increases separation among prompt-conditioned response distributions. These results support system prompt ensemble optimization as a promising approach to improving LLM creativity at inference time.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34760",
+      "code": "",
+      "notes": "",
+      "authors": "Daiwei Chen, Anda He, Binwei Yao, Junjie Hu, Ramya Korlakai Vinayak",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "evacuation-traffic-prediction-for-dynamic-transportation-networks-over-multiple-",
+      "arxiv_id": "2611.34687",
+      "title": "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach",
+      "abstract": "High traffic demand during hurricane evacuations causes severe congestion on major highways, leading to delays and safety risks for evacuees. Predicting evacuation traffic in real-time can significantly enhance evacuation management efforts. However, evacuation traffic is highly dynamic and uncertain due to evolving hurricane characteristics and diverse population response. Each hurricane has unique characteristics and evacuation contexts, resulting in different spatial-temporal traffic patterns. Moreover, the structure of detector-based transportation networks varies across multiple hurricanes. Hence, a model trained on the data from one hurricane may not generalize well for others. This study proposes a generalized dynamic graph learning framework using traffic detectors and evacuation data from 12 historical hurricanes. Leveraging the dynamic nature of transportation network, we develop a Graph Convolutional Long Short-Term Memory (GCN-LSTM) model that predicts evacuation traffic up to 6 hours in advance. For an unseen hurricane (Milton, 2024), the model shows strong generalizability, achieving an RMSE of 280.6 and R2 of 0.96 for 1-hour prediction, and an RMSE of 459.8 and R2 of 0.89 for overall 6-hours prediction. We also introduce a modular training approach, where we evaluate performance improvements by sequentially incorporating data from multiple hurricanes. The proposed model outperforms state-of-the-art baseline models for overall 6-hour prediction horizons. Ablation experiments show an 8.4% improvement in RMSE for the proposed dynamic GCN-LSTM model compared to its static counterpart. Traffic management officials can use the developed model to understand future traffic conditions during hurricane evacuation in advance and take proactive measures to reduce delays during evacuation.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34687",
+      "code": "",
+      "notes": "",
+      "authors": "Md Nafees Fuad Rafi, Samiul Hasan",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": ""
+      }
+    },
+    {
+      "id": "decisionreplay-a-corpus-and-offline-simulator-for-ensembling-decision-models",
+      "arxiv_id": "2611.34627",
+      "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
+      "abstract": "Comparing ensembles, routers and cascades requires the output of every model on every item, and its cost. Stored collections built for routing keep no per-option probabilities. We provide a dataset on which ensemble methods, routers and cascades are simulated quickly, without new model calls. DecisionReplay holds the probability vectors of 17 commercial decision models, endpoints that return a probability for every answer option, on 35 benchmarks, with the token counts, billed cost and measured latency of every call, all released. A deterministic simulator replays any policy that selects, combines or cascades them. One well-chosen model per benchmark is hard to beat: pooling all models loses 2.7 accuracy points to it, and stacking gains 1.0 points at 3.4 times its cost. The models are wrong together: two that are both wrong choose the same wrong option in 72% of cases. The best router matches that model at 64% of its cost, and certified early exit cuts the cost of a stacked ensemble by 43% without changing an answer. DecisionReplay makes it cheap and fast to test whether a new method changes these results.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34627",
+      "code": "",
+      "notes": "",
+      "authors": "Dean Ariel, Seffi Cohen",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Benchmark",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "medskill-e-2-evaluating-and-evolving-skills-for-medical-agents",
+      "arxiv_id": "2611.34250",
+      "title": "MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents",
+      "abstract": "Large language model (LLM) agents increasingly use skills to access domain knowledge and complete real-world tasks. We observe that even when a skill specifies the rules and procedures needed for a task, agents may fail to apply them effectively during autonomous execution, a phenomenon we call skill Enable But Underuse (EBU). This issue is particularly consequential in medical tasks, where overlooking a single critical constraint can yield a plausible but incorrect result. To evaluate and address EBU, we introduce MedSkill-E$^{2}$, a framework for evaluating and evolving skills for medical agents. We construct EBU-Bench, a challenging benchmark covering 12 medically relevant task groups and associated skills, to evaluate agents' ability to use available skills autonomously. We quantify the EBU gap as the difference in skill-use accuracy between autonomous use and explicitly guided reading and application of the same skill. On EBU-Bench, all evaluated model-harness combinations exhibit EBU, with a mean gap of 43.94 percentage points (pp). For the same model, skill-use accuracy under autonomous use differs by up to 38.96 pp across harnesses. Motivated by these observations, we propose EBU-Evolve, which uses execution feedback from autonomous and explicitly guided skill use to distill effective guidance into reusable skill instructions. Relative to their pre-evolution versions, the revised skills improve skill-use accuracy during autonomous execution by 33.33 to 55.17 pp and continue to yield improvements when transferred across multiple models and harnesses. Our results show that autonomous skill-use accuracy varies across harnesses with the model and skill held fixed, and model rankings can change. EBU can persist even after a skill is opened. EBU-Evolve improves autonomous skill-use accuracy on unseen tasks within the same skill, with gains transferring across models and harnesses.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34250",
+      "code": "",
+      "notes": "",
+      "authors": "Jingjing Hua, Shaocong Wei, Jianghan Shen, Junzhi Ning, Min Cen et al.",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Benchmark",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "reforge-llm-assisted-rtl-bug-repair-with-structured-context-and-verification-fee",
+      "arxiv_id": "2611.33748",
+      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
+      "abstract": "Large language models (LLMs) can write and repair RTL, but successful compilation or testbench execution does not establish defect removal, behavioral preservation, security, or implementation feasibility. Existing LLM-based RTL repair methods often report a single repair rate without retaining separate evidence for these properties, limiting reproducible comparison and integration into hardware design flows. We present REFORGE, which, to our knowledge, is the first LLM-assisted RTL repair framework that maintains and accumulates structured repair evidence across iterations, allowing it to generate fixes that satisfy multiple objectives simultaneously, including functionality, behavioral equivalence, security, and cost efficiency. REFORGE profiles buggy RTL, identifies structural and security-relevant features, localizes failing behavior, and uses verification-guided diagnosis to generate complete RTL repair variants. Each variant undergoes syntax checking, simulation, formal analysis, off-trigger preservation, security re-scan, and synthesis-based power, performance, and area analysis. We implement REFORGE as a backend-independent repair-and-verification flow and evaluate it in 288 runs across three LLM backends and three benchmark suites. On CirFix, the proposed context and diagnosis increase runs delivering a checked repair from 32/63 to 51/63, while every configuration repairs the Hack@DAC OpenTitan defect. Evidence records also show that a testbench-only criterion reports 3.9 times more repairs than the full set of applicable checks, security-clean outputs may lack functional verification, and different RTL repairs can implement equivalent hardware. These results show that LLM-generated RTL repairs require explicit multi-stage verification evidence rather than a single pass/fail outcome.",
+      "venue": "DATE 2027",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.33748",
+      "code": "",
+      "notes": "",
+      "authors": "Tanvir Hossain, Sudipta Paria, Aidan Gleason Myers, Swarup Bhunia, Tamzidul Hoque",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "ca-rag-constraint-aligned-retrieval-for-structurally-faithful-long-form-generati",
+      "arxiv_id": "2611.33497",
+      "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
+      "abstract": "Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence supporting explicit structural obligations. Semantically relevant retrieval may therefore omit information needed for mandatory downstream clauses. We propose Constraint-Aligned RAG (CA-RAG), a retrieval-conditioning framework that augments section-specific queries with ontology-derived structural constraints and policy-grounded knowledge-graph relations before evidence selection. Retrieval-only evaluation with manually annotated evidence shows consistent improvements across retrieval budgets. At $k=6$, CA-RAG increases Precision@$k$ from $0.5268$ to $0.5692$, pooled Recall@$k$ from $0.5402$ to $0.5950$, and F1@$k$ from $0.5389$ to $0.5672$ over standard RAG. Generation experiments further show improvements in compliance and reliability in several model--domain settings, while generation-only constraints achieve higher clause coverage but lower overall compliance and reliability. These results indicate that structurally aligned retrieval can improve evidence sufficiency in compliance-sensitive long-form generation.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33497",
+      "code": "",
+      "notes": "",
+      "authors": "Vimal Kumar Kumar, Meghana Kshirsagar, Conor Ryan",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "dynamic-reasoning-in-next-gen-detection-and-response-an-empirical-study-of-llm-t",
+      "arxiv_id": "2611.33470",
+      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+      "abstract": "We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform under strict human-analyst attention budgets (Recall at B alerts/day). Across 56 reproducible experiments spanning a multi-layer enterprise-and-cloud simulator and four public datasets (SOREL-20M, BODMAS, LANL, and DARPA Transparent Computing), we test twelve architectural claims governing modern fleet-scale defense. First, we show that fleet growth halves recall at a fixed analyst budget even at negligible compute cost (<$0.0003 per million events), and that rarity-weighted graph risk propagation outperforms GraphSAGE without neural training. Second, evaluating frontier reasoning models (Gemini) and fine-tuned open-weight models (Qwen3-4B) for alert triage reveals that unconstrained LLM auto-closure eliminates 90% of false positives while silently discarding 31-44% of true attack cases. Third, post-training with Group Relative Policy Optimization (GRPO) causes severe reward hacking on unseen attack classes, suppressing up to 86% of novel attacks compared to two-epoch supervised fine-tuning. Finally, against an adaptive adversary generating plausible cover stories in benign telemetry fields, LLM triage evasion rises sharply unless gated by a deterministic policy harness prior to model invocation.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33470",
+      "code": "",
+      "notes": "",
+      "authors": "Jeremy Canale",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "evicraft-can-minecraft-agents-find-what-they-cannot-see",
+      "arxiv_id": "2611.32765",
+      "title": "EviCraft: Can Minecraft Agents Find What They Cannot See?",
+      "abstract": "In Minecraft, a common testbed for embodied agents, semantic tools such as mineBlock pick targets from the simulator's loaded world state without a visibility test, so a buried ore the agent has never seen is one call away, and scores cannot show whether the agent searched. We formalize the missing requirement as evidence closure: every decision of an agent system, including those inside its tools, may depend on the world only through facts for which the agent holds evidence. EviCraft is a runtime and benchmark that enforces closure below the agent and makes the admission rule an experimental variable: a perception-grounded regime (G) admits only what is in line of sight or returned by the agent's own actions, and a loaded-state regime (L) reproduces standard tool stacks, with agents, tools, and worlds held fixed. On Survival, the regime effect exceeds the strongest agent's lead: under G, three mid-sized agents reach the diamond in 32%-40% of runs, against 76%-94% under L, and the strongest agent under G scores below each of them under L. In two models, removing only the line-of-sight test closes 93%-96% of the score gap, and loading state only inside tools recovers 70%-98%, so safeguards on observations and queries leave most of the leak open. In open-ended acquisition, the gain from L concentrates in items that depend on buried resources or mobs. Code and benchmark are available at https://github.com/AllenReder/EviCraft",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32765",
+      "code": "https://github.com/AllenReder/EviCraft",
+      "notes": "",
+      "authors": "Wenyou Yi, Lantian Zhang, Guanlin Chen, Xingqiu Xu, Haiyang Sun et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "rightdiff-learning-generative-reward-models-to-judge-by-the-right-differences",
+      "arxiv_id": "2611.32166",
+      "title": "RightDiff: Learning Generative Reward Models to Judge by the Right Differences",
+      "abstract": "Generative reward models typically rely on generic query-level rubrics or unconstrained rationales, overlooking the fact that pairwise preference is driven by response-specific differences. Moreover, optimizing solely for outcome correctness encourages models to exploit superficial shortcuts such as verbosity and formatting, triggering rationale drift. To address this, we propose RightDiff, which structures pairwise evaluation into an evidence-grounded evaluation trajectory executed in a single autoregressive generation. RightDiff explicitly discovers contrastive differences between candidates, categorizes them into material or immaterial factors, and induces pair-specific rubrics before final adjudication. To train this process without post-hoc rationalization, we synthesize demonstration data via response-isolated prompts and optimize the reward model with a difference-alignment reward regularized by budget-constrained one-to-one matching and multiplicative gating. RightDiff achieves state-of-the-art preference modeling performance on RewardBench and RM-Bench, surpassing all open-source reward models and leading proprietary LLM judges. Downstream, it provides reliable supervision for direct preference optimization on Arena-Hard and AlpacaEval while effectively resisting length shortcuts.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32166",
+      "code": "",
+      "notes": "",
+      "authors": "Qiyuan Chen, Hongsen Huang, Jiahe Chen, Renjie Hua, Hongxia Xu et al.",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "making-evaluation-explicit-is-not-enough-supervising-the-evaluation-process-in-g",
+      "arxiv_id": "2611.32161",
+      "title": "Making Evaluation Explicit Is Not Enough: Supervising the Evaluation Process in Generative Reward Models",
+      "abstract": "Generative reward models (GRMs) make language-model evaluation more explicit by generating critiques, rubrics, or intermediate analyses before predicting a final preference. However, explicit evaluation does not necessarily imply a reliable evaluation process: under outcome-only supervision, a model may reach the correct final preference while producing weak or unsupported intermediate judgments, turning the evaluation into a post-hoc rationalization. We introduce STEP-GRM, a framework that directly supervises the intermediate evaluation process of rubric-based GRMs. In addition to conventional preference supervision, STEP-GRM provides structural guidance for rubric construction and local supervision for criterion-level judgments, encouraging the model to learn not only the correct final preference but also a more reliable process for reaching it. Extensive experiments show that STEP-GRM achieves strong performance on standard reward-modeling benchmarks while improving the consistency and correctness of intermediate evaluations. Moreover, reward signals produced by STEP-GRM lead to better downstream policy optimization, demonstrating that more reliable evaluation processes can translate into practical gains beyond reward-model accuracy.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32161",
+      "code": "",
+      "notes": "",
+      "authors": "Qiyuan Chen, Yuze Zhao, Jiahe Chen, Hongsen Huang, Hongxia Xu et al.",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "retraq-manifold-constrained-critic-guidance-for-flow-policies-in-rl",
+      "arxiv_id": "2611.32148",
+      "title": "RetraQ: Manifold-Constrained Critic Guidance for Flow Policies in RL",
+      "abstract": "A learned critic can improve a pretrained flow-matching policy by steering sampled actions toward higher predicted value. However, even a critic that fits the behavior data well can provide misleading action gradients. Gradient components pointing away from the data-supported region are weakly constrained by behavior data and can lead guidance to exploit critic extrapolation errors. We introduce RetraQ (Retraction-based Q-guidance), which uses geometry encoded by the pretrained flow to constrain both the direction and the destination of critic guidance. A single velocity evaluation of the frozen flow defines a denoising map. RetraQ filters the critic gradient with the map's Jacobian and applies the map itself to correct the updated action. Our analysis characterizes when these operations approximate tangent filtering and retraction onto the behavior manifold. The same update guides actions at test time and provides targets for policy distillation and online reinforcement learning. In controlled studies, RetraQ improves true return while keeping refined actions close to the data-supported region, and its distillation targets remain more stable than those of raw critic ascent. In offline-to-online training on LIBERO and OGBench, RetraQ achieves higher mean final success than the evaluated critic-guidance baselines. On a real-world plug-insertion task, test-time RetraQ improves the success rate of a behavior-cloned $π_{0.5}$ policy from 55.0% to 76.7%. Online training further increases success to 98.3% in only 30 minutes and 100% within one hour. Project page: https://2027ICLR.github.io/retraq/",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32148",
+      "code": "",
+      "notes": "",
+      "authors": "Xuanzhuo Liu, Wu Chen, Ruixiang Wu, Shuai Yuan, Chuankang Li et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "povi-agentic-poetry-to-video-generation-with-knowledge-grounding-and-figurative-",
+      "arxiv_id": "2611.34690",
+      "title": "PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding",
+      "abstract": "Poetry-to-video generation requires more than translating text into visual scenes. Poetic language is highly compressed, often depends on historical and cultural knowledge, and frequently conveys meaning through metaphor, imagery, and other non-literal expressions. We introduce PoVi, a benchmark and agentic framework for grounded poetry-to-video generation, evaluating semantic grounding, discourse coherence, and audiovisual realization. PoVi reconstructs poem semantics into an evidence-bounded representation and progressively transforms them into narration, interpretation, character assets, and shot-level visual plans, followed by narration-aligned video generation. Across three planning backbones and four video generators, PoVi consistently improves over single-call generation, with the largest gains on implicit background knowledge and metaphorical relations. PoVi provides a testbed for studying knowledge-grounded, long-horizon multimodal generation beyond direct text-to-video synthesis.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34690",
+      "code": "",
+      "notes": "",
+      "authors": "Yuxia Zhu, Shiying Zhang, Lingzhuang Sun, Song Yang, Siheng Wu et al.",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "when-ink-meets-pixel-intent-aware-ocr-with-vlms-for-human-corrected-financial-do",
+      "arxiv_id": "2611.32446",
+      "title": "When Ink Meets Pixel: Intent-Aware OCR with VLMs for Human-Corrected Financial Documents",
+      "abstract": "Human annotations on documents (such as arrows, carets, strikethroughs, and insertions) express corrective intent yet existing OCR and document understanding systems treat these marks as visual noise rather than semantic edit operations. We introduce intent-aware OCR, the task of generating corrected transcriptions by jointly reasoning over original document content and visual intent cues (handwritten or digital) that convey edit intent. To support this setting, we present DocIntent, a multimodal dataset of 1,600 financial documents with over 5,700 annotated visual intent cues, each paired with layout-aware, intent-resolved OCR targets. We further introduce IntentBench, a 216-document benchmark designed to evaluate model robustness under diverse real-world annotation conditions. Leveraging DocIntent, we fine-tune DocIntentOCR, a suite of 3B and 7B parameter vision-language models, under direct intent supervision on corrected transcriptions. On IntentBench, the fine-tuned 3B and 7B models achieve F1-scores of 0.81 and 0.83, respectively, substantially outperforming commercial closed-source (e.g., GPT-4.1 (0.626)), and open-source models (e.g., LLaMA-3.2-Vision-90B (0.50)) demonstrating that intent-aware supervision enables compact domain-specific models to outperform substantially larger general-purpose systems on this task. This work establishes intent-aware OCR as a novel human-in-the-loop document understanding task and provides foundational resources (dataset, benchmark, models) to advance research in interactive document processing.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32446",
+      "code": "",
+      "notes": "",
+      "authors": "Akshata A Bhat, Daman Deep Singh, Niyati Chhaya",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "evidence-aligned-benchmarking-and-learning-for-medical-video-language-models",
+      "arxiv_id": "2611.34465",
+      "title": "Evidence-Aligned Benchmarking and Learning for Medical Video Language Models",
+      "abstract": "A medical video language model should answer from the visual evidence its question asks about. We find three places where this breaks down and address each with an approach we call MedEvidU. First, benchmarks reward answers that ignore the video: on one dataset, the position of a clip within its recording predicts the surgical step in 37% of questions, and a constant answer beats every trained model on a standard safety-assessment metric. We build MedVidBench-v2, 34 tasks from 18 surgical and clinical video datasets, in which prompts and metrics are audited with answers given without video, and which tests unseen hospitals and windows cut blindly from whole recordings. Second, common video encoders merge consecutive frames into shared tokens, so a question about one frame is answered from a blend of two. Query-slot inputs give each queried frame its own tokens at almost no extra cost. Third, a fine-tuned model has memorized its training questions, which leaves little to learn from. Label-matched question resampling (LQR) adds unseen questions about the same recordings while keeping the answer distribution fixed, in a final supervised epoch and in reinforcement learning. Together, these raise the grounding IoU of a 4B model from 30.4 to 44.4, above a supervised 27B model, and instrument grounding at an unseen hospital from 33.9 to 72.5. On blindly cut windows, event-presence accuracy improves by 5.5 points and localization F1 by 8.1 points. Project page: https://gaozhongpai.github.io/MedEvidU/",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34465",
+      "code": "",
+      "notes": "",
+      "authors": "Zhongpai Gao, Anwesa Choudhuri, Meng Zheng, Benjamin Planche, Terrence Chen et al.",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "can-visual-world-models-see-force",
+      "arxiv_id": "2611.34422",
+      "title": "Can Visual World Models See Force?",
+      "abstract": "World models and vision-language-action policy models are increasingly proposed as foundations for robot manipulation. They predict how scenes evolve and which actions to take, yet successful manipulation depends not solely on following observable trajectories but also on the hidden variable of interaction force. Neurophysiology has shown that humans possess a visual prior for this hidden variable, motivating us to ask the question: Do the representations of visual foundation models also capture the forces involved in an interaction? We define force awareness as the ability of representations to (1) indicate when contact force is applied, (2) track how it changes during an interaction, and (3) reflect how large it is. We probe frozen image, video, world- and policy model representations with a lightweight readout trained on synchronized video and force measurements from two manipulation datasets. Our experiments show that most models capture when contact occurs but not how much force is being applied. Surprisingly, robot post-training does not improve this either, highlighting an important gap in current models capabilities.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.34422",
+      "code": "",
+      "notes": "",
+      "authors": "Felix Tristram, Benjamin D. Killeen, Nassir Navab",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Benchmark",
+        "modality": "Image"
+      }
+    },
+    {
+      "id": "3d-coca-v3-contrastive-learners-with-scene-graphs-for-urban-scene-understanding",
+      "arxiv_id": "2611.33835",
+      "title": "3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding",
+      "abstract": "Understanding large-scale 3D urban scenes requires representations that capture both multi-scale geometric structures and complex spatial relationships. However, existing 3D vision-language methods primarily emphasize global semantic alignment or object-level representations, leaving structured relational modeling underexplored within unified contrastive and generative frameworks. In this paper, we present 3D CoCa v3, a scene-graph-enhanced contrastive and generative framework for urban 3D scene understanding. Our framework features a Pyramid Vision Encoder for multi-scale geometric representation learning and a language-model-based decoder with question-guided caption retrieval and visual cross-attention. We further introduce MSG-based relational descriptions to enrich contrastive 3D-language alignment with structured spatial relationships. To support semantic and relational supervision, we construct City3D-9.6K, a multi-view urban vision-language dataset with aligned visual-geometric observations, scene captions, and scene graphs. Extensive experiments on City-3DQA demonstrate that 3D CoCa v3 achieves 88.35% and 64.79% overall top-1 accuracy on the sentence-wise and city-wise splits, surpassing 3D CoCa v2 by 20.88 and 3.57 percentage points, respectively. Furthermore, 3D CoCa v3 achieves the best performance on GeoEval3D, demonstrating its effectiveness in urban spatial reasoning and geometric understanding. Code is available at https://github.com/AIGeeksGroup/3DCoCav3.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.33835",
+      "code": "https://github.com/AIGeeksGroup/3DCoCav3",
+      "notes": "",
+      "authors": "Nannan Zhang, Ting Huang, Zeyu Zhang, Haoyu Chen, Yanjie Zhu et al.",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "bridging-transferability-and-discriminability-via-positive-unlabeled-domain-adap",
+      "arxiv_id": "2611.33790",
+      "title": "Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events",
+      "abstract": "Mapping the damage to buildings following natural and human-caused disasters is essential for disaster response and humanitarian assistance. However, differences in hazard types, geographic environments, building characteristics, and imaging conditions cause cross-event distribution shifts that limit the generalization of deep learning models to new disaster events, even for geospatial foundation models (GFMs) pretrained on extensive Earth observation data. Unsupervised domain adaptation (UDA) can mitigate these shifts, but adaptation remains challenging when damage-proportion and damage-appearance shifts coexist and interact. We identify enhancing target-domain discriminability as key to addressing this challenge. To this end, inspired by positive-unlabeled (PU) learning, we introduce positive-unlabeled domain adaptation, a paradigm that incorporates PU weak supervision to enhance target-domain discriminability, requiring only a few labeled damaged buildings in the target domain. Building upon this straightforward intuition, we develop Positive-ANchored Domain Adaptation (PANDA), comprising two complementary and mutually reinforcing components: Pairwise Alignment with Intra-class Robustness (PAIR) for discriminative representation learning and Refine Gate and Verifier (RAV) for supervision refinement. On a global-scale multi-disaster benchmark, PANDA generally outperforms representative domain adaptation and PU learning methods. Results on the 2025 Los Angeles wildfires show its effectiveness in new disaster scenarios with few labeled damaged buildings. Further experiments demonstrate the potential of integrating PANDA with GFMs for cross-event adaptation. These findings highlight PANDA's practical potential for rapid, reliable, and cross-event building damage mapping.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.33790",
+      "code": "",
+      "notes": "",
+      "authors": "Qirui Wang, Hengwei Zhao, Xiaoshu Yang, Jingtao Li, Bo Li et al.",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Image"
+      }
+    },
+    {
+      "id": "spectral-colorimetry-based-on-gmoe-for-temperature-measurement-in-explosion-fiel",
+      "arxiv_id": "2611.33750",
+      "title": "Spectral Colorimetry Based on GMoE for Temperature Measurement in Explosion Fields",
+      "abstract": "Spectroscopic thermometry in explosion fields has attracted considerable attention in related engineering domains, primarily because it can mitigate the interference of traditional contact methods with temperature distributions and address the limitations of high-temperature measurement scenarios. However, existing physics-model-driven methods typically rely on regressing a single radiance-ratio pair, which limits their adaptability to wide-range temperature estimation. This limitation arises from notable variations in the mapping between grayscale ratios and radiance ratios at different temperatures. In contrast, existing data-driven methods often suffer from limited performance due to the scarcity of training data, a challenge exacerbated by the sensitivity of explosion fields. In this work, we propose a gated mixture of experts (GMoE) framework that integrates a divide-and-conquer strategy in deep learning with physical prior knowledge for temperature estimation, thereby decomposing the complex task into multiple expert-specific subtasks. Specifically, each expert is developed using physically calibrated polynomial functions to model the relationship between grayscale ratios and radiance ratios for a given pair of spectral bands, with temperature then estimated using a physical model incorporating the corresponding parameters. Additionally, a gating network is designed to adaptively weight the outputs of different experts and generate the final temperature estimate. Experimental results demonstrate that the proposed framework achieves the best performance when implemented with the Transformer-based gating network, yielding a mean RMSE of $12.70 \\pm 1.32$ K and a mean MAE of $7.96 \\pm 0.86$ K. Compared with conventional spectral colorimetry, the proposed framework reduces the mean RMSE and MAE by 63.4\\% and 70.8\\%, respectively.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.33750",
+      "code": "",
+      "notes": "",
+      "authors": "Jie Fang, Wenhao Li, Jianning Yang, Nan Wang",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": ""
+      }
+    },
+    {
+      "id": "biomechanically-grounded-prediction-of-selective-motor-control-and-clinical-outc",
+      "arxiv_id": "2611.32890",
+      "title": "Biomechanically Grounded Prediction of Selective Motor Control and Clinical Outcomes from Infant Video",
+      "abstract": "Early identification of cerebral palsy (CP) relies on observational assessments of spontaneous infant movement, such as the General Movement Assessment (GMA) and the Baby Observational Selective Control AppRaisal (BabyOSCAR), which require trained raters and substantial scoring time. Existing automated approaches derive hand-engineered features from two-dimensional keypoints, which describe image-plane motion rather than the three-dimensional behavior of individual joints. We present Baby Biomechanical 3D Body (BB3D), an infant-adapted, biomechanical pipeline that estimates joint-angle trajectories from single-camera video. Against a multi-view markerless motion capture reference in 17 infants, BB3D's median Procrustes-aligned error was 17.5~mm for joint centers and 20.4~mm for marker sites. A spatio-temporal transformer, pretrained on BB3D joint-angle trajectories from 1k+ single-camera recordings, and fine-tuned on 550 videos from 350 infants, predicted each individual BabyOSCAR item with a mean within-site AUC of 0.79 and the BabyOSCAR total with a Spearman correlation of 0.86 on held-out recordings. Without being trained on diagnosis, the predicted total separated infants with CP from those without CP with an AUC of 0.86, exceeding a replicated two-dimensional feature classifier (0.67) but below the expert clinician rater's total (0.97). Predicted scores also carried information about functional ability and body distribution, though less than expert clinician scores. These results show that biomechanically grounded representations of monocular video can support scalable, joint-level assessment of selective motor control in infancy",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32890",
+      "code": "",
+      "notes": "",
+      "authors": "Divya Joshi, Ruize Yang, Colleen Peyton, R. James Cotton",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Video"
+      }
+    },
+    {
+      "id": "scalpel-and-brush-pruning-and-targeted-weight-editing-of-a-small-language-model-",
+      "arxiv_id": "2611.33426",
+      "title": "Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent",
+      "abstract": "It has recently been shown that an LLM can itself edit the weights of a language model, yet it remains unclear which part of such a result is due to the agent and which part is reproduced by a random edit of the same shape, by an instruction in the prompt, or by a standard procedure without an LLM. We unify repair and pruning as sparse weight edits to optimize a metric we specify, using BLEU as an example: three tasks -- targeted weight repair (\"brush\"), structured MLP neuron pruning (\"scalpel\", zeroing pruned weights), and layer removal with repair - are assigned to a DeepSeek Harness agent powered by DeepSeek-V4.1-Flash, with up to 50 dev evaluations. We study Qwen2.5-Math-1.5B-Instruct in three independent runs per task, with final evaluation on two hidden splits. On ordinary differential equations, changing at most 0.0084% of weights raised test BLEU by 24-32% on second-order equations and by a factor of 1.8-2.5 on equations with polynomial right-hand sides. An independent substitution check showed that higher BLEU reflects notation alignment rather than improved correctness. Masks that remove 12.5-15% of MLP neurons shrink the model by 9.4-11.2% with mean BLEU loss of at most 0.01 on both hidden splits, whereas standard pruning with equal shares per layer failed the constraint at all tested shares. On seven-class GoEmotions classification, edits raise macro-F1 from 0.100 to 0.396-0.451 on test and from 0.175 to 0.455-0.476 on holdout. A ridge-based classifier written into agent-selected weight rows yields macro-F1 of 0.424 and 0.464. Pruning search with the same evaluation limit removes 15.9% of neurons versus 14-21.4% for agent runs passing the hidden check. Standard procedures without an LLM reproduce much of the performance once given the location and form of intervention found by the agent; a comparison of agentic and non-agentic search remains open.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33426",
+      "code": "",
+      "notes": "",
+      "authors": "Sergei Koltcov, Vera Ignatenko, Anton Surkov, Rabie Abdultawab Ramadan",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "gaussian-priors-from-nonlinear-pdes-with-the-semiclassical-approximation",
+      "arxiv_id": "2611.33400",
+      "title": "Gaussian priors from nonlinear PDEs with the semiclassical approximation",
+      "abstract": "Probabilistic numerical methods for partial differential equations (PDE) combines the governing physics with observations to treat solving the PDE as a Bayesian inverse problem. This allows techniques to quantify the uncertainty in the field reconstruction under model-form error. In the majority of cases, a Gaussian prior is assigned to the field of interest, and Bayes's theorem in the infinite-dimensional setting is used to derive the posterior. While Gaussians have been shown to be well-suited for linear PDEs, a similar treatment for nonlinear PDEs remains open-ended. In this work, study the use of the semiclassical approximation to construct Gaussian priors from variational energies or integrated square residuals for probabilistic numerics. The prior is derived by expanding the PDE energy about a stable solution and uncovering a Gaussian form. We then analyze the different characteristics of the resulting priors as they pertain to the inverse problem. In particular, we find that the covariance operator is given by the inverse of the Hessian of the energy whose associated Cameron-Martin space is the solution space of the PDE. We also find that the prior responds to model-form error by sharpening or flattening itself depending on the distance between the ground truth and the solution of the assumed model.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33400",
+      "code": "",
+      "notes": "",
+      "authors": "Alex Alberts",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "federated-learning-with-uncertainty-quantification-on-pseudo-label-exchange",
+      "arxiv_id": "2611.33395",
+      "title": "Federated Learning with Uncertainty Quantification on Pseudo Label Exchange",
+      "abstract": "In this work, we investigate federated stochastic operator learning for stochastic partial differential equations (SPDEs), with an emphasis on heterogeneous client data distributions and uncertainty quantification. Federated learning enables clients to collaboratively train models without exchanging their original solution data, but conventional federated averaging can suffer significant performance degradation when client distributions differ, particularly when their input function supports are disjoint. To address these challenges, we propose the Federated Stochastic Operator Network (FedSON), a two-phase framework that combines auxiliary data construction with stochastic operator learning. In the first phase, locally trained deterministic neural operators and their corresponding input functions are exchanged to generate pseudolabeled auxiliary data, enabling the federated model to learn across heterogeneous input distributions without sharing original solution trajectories. In the second phase, a stochastic operator network is trained on top of the frozen deterministic operator to characterize stochastic fluctuations and quantify uncertainty in the predicted solutions. Numerical experiments involving the heat equation, viscous Burgers' equation, and two-dimensional advection-diffusion equation demonstrate the FedSON substantially improves deterministic prediction accuracy under heterogeneous client distributions while producing uncertainty estimates comparable to those obtained through centralized training.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33395",
+      "code": "",
+      "notes": "",
+      "authors": "Jingqiao Tang, Phuoc-Toan Huynh, Richard Archibald, Feng Bao",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": ""
+      }
+    },
+    {
+      "id": "can-a-short-video-clip-verify-a-model-fix",
+      "arxiv_id": "2611.33393",
+      "title": "Can a Short Video Clip Verify a Model Fix?",
+      "abstract": "A developer who reproduces a video model's error on a short clip can replay that clip after an update. How often does a correct clip answer mean the original test now passes? On 960 prespecified CG-Bench questions, we updated from Qwen2-VL-2B-Instruct to Qwen2.5-VL-7B-Instruct. Accuracy on a 64-frame sample spanning the full video rose from 27.9% to 33.3%. Before scoring the newer model, we froze 388 clips on which the older model reproduced its exact reference error. The updated model passed the reference on 51 of 116 clip passes (44.0%, 95% Wilson interval 35.3-53.0%) and on 16 of 272 clip failures (5.9%). Closing cases on a clip pass would have declared 65 unresolved reference failures fixed. Requiring a clip pass would have missed 16 of the 67 reference fixes (23.9%). In a separate 1,028-video study with different checkpoints and direct option scoring, only 15 clips passed, and the 16-frame reference confirmed one. For the generated-answer update, the short replay identified cases worth checking, while the original input remained necessary to verify individual fixes.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33393",
+      "code": "",
+      "notes": "",
+      "authors": "Raj Shan",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Benchmark",
+        "modality": "Video"
+      }
+    },
+    {
+      "id": "probabilistic-machine-learning-for-total-kinetic-energy-distributions-in-neutron",
+      "arxiv_id": "2611.33379",
+      "title": "Probabilistic Machine Learning for Total Kinetic Energy Distributions in Neutron-Induced Fission",
+      "abstract": "The incident-neutron-energy dependence of post-neutron total-kinetic-energy (TKE) distributions, particularly their width in the multichance-fission regime, provides a sensitive test of fission calculations. We investigate how the General Description of Fission Observables (GEF) and probabilistic machine-learning models trained on GEF reproduce measured TKE distributions, emphasizing their width at high incident-neutron energies and extrapolation beyond the training range. Gaussian process regression (GPR), GPR with a white-noise kernel, a mixture density network (MDN), and a Bayesian mixture density network (BMDN) are evaluated on a common calculated dataset. An extended MDN/BMDN analysis uses 1,025 GEF spectra from 20 target nuclei and 60 measured distributions. Training ranges of up to 20, 40, and approximately 76 MeV are compared with matched-size controls extending to 30 or 40 MeV while preserving the number of spectra per target. Above 40 MeV, the BMDN width mean absolute error relative to experiment decreases from 5.63 MeV for training up to 20 MeV to 2.70 and 2.53 MeV for two matched-size 30-MeV controls and 1.77 MeV for the matched-size 40-MeV control. Predictive-interval coverage relative to GEF above 40 MeV rises from 52.3% to 92.3% between the 20-MeV and full training ranges. Agreement with measured mean TKE and widths is target dependent, with no uniform ordering among GEF, MDN, and BMDN. The results demonstrate the sensitivity of high-energy widths to training-energy coverage, with improvements already evident at 30 MeV. The comparatively slow variation of GEF widths at high energies limits the extent to which these improvements can be attributed to learning nontrivial energy dependence. Adequate training-energy coverage is critical for reproducing the calculated high-energy evolution, while agreement with experiment remains constrained by the underlying fission model.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33379",
+      "code": "",
+      "notes": "",
+      "authors": "Vaia Prassa, Martha Papadopoulou, Christos Bompotas",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": ""
+      }
+    },
+    {
+      "id": "discovering-explicit-magnetic-core-loss-equations-via-symbolic-sparse-identifica",
+      "arxiv_id": "2611.33364",
+      "title": "Discovering Explicit Magnetic Core-Loss Equations via Symbolic Sparse Identification",
+      "abstract": "Compact core loss equations are essential tools in magnetic component design, but existing approaches trade accuracy against interpretability. Empirical models such as the Steinmetz Equation (SE) yield compact expressions of limited accuracy, while machine learning methods achieve high accuracy as black-box predictors. This paper bridges the gap with a Symbolic Sparse Identification (SSI) framework, which casts core loss modeling as a data-driven symbolic regression problem and recovers unknown equations directly from measured data, without presuming a functional form. First, a comprehensively expanded library of symbolic candidate terms far richer than the SE is constructed. Second, the governing terms are isolated from this library by sparse regression. Third, the coefficients of the retained terms are refined with an AdamW optimizer to maximize accuracy and form an analytical equation. Experiments on Fair-Rite 78, 79, and 95 yield test mean absolute percentage errors of 1.89%, 1.01%, and 1.56%, respectively, with only 10, 10, and 7 active terms. Comparisons with empirical, numerical, and symbolic models quantify the resulting balance of accuracy and compactness. SSI thus provides an explicit and physically guided approach for high-frequency magnetic characterization and design.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33364",
+      "code": "",
+      "notes": "",
+      "authors": "Haoyu Wang, Jialin Zheng, Ziyang Xu, Yihao Wu, Alex Hanson",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "understanding-failure-patterns-in-llm-based-mathematical-optimization-modeling",
+      "arxiv_id": "2611.33351",
+      "title": "Understanding Failure Patterns in LLM-Based Mathematical Optimization Modeling",
+      "abstract": "Industrial optimization involves complex constraints, making optimization modeling difficult to automate. Large language models (LLMs) have been explored for generating optimization models from natural language, but their reliability in end-to-end settings remains limited, often producing non-executable, infeasible, or feasible but incorrect solutions. In this work, we study failure modes in LLM-based optimization modeling by decomposing the process into three components: mathematical reasoning, solver usage, and domain knowledge, and constructing datasets that target each aspect. Using these datasets, we analyze how different components relate to errors and find that they are associated with different types of failure, although these relationships are not always strong or consistent. Furthermore, while combining these components improves execution reliability, feasible but incorrect solutions remain the dominant failure mode, suggesting a remaining gap between executability and correctness. These findings highlight limitations of current dataset designs and suggest the importance of data that better capture constraint completeness and formulation accuracy to enhance reliability.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33351",
+      "code": "",
+      "notes": "",
+      "authors": "Ryoichi Takase, Xian Yeow Lee, Hikaru Tomonari, Masaya Tsunokake",
+      "tags": {
+        "topic": "AI for Math",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "flowersbench-a-fluidflower-inspired-dataset-for-benchmarking-carbon-storage-surr",
+      "arxiv_id": "2611.33335",
+      "title": "FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures",
+      "abstract": "Machine learning surrogates are emerging as a computationally efficient tool for uncertainty quantification in geological carbon storage (GCS). Geological structure constitutes a major source of uncertainty; however, existing benchmark simulation datasets predominantly vary petrophysical and operational parameters within a fixed geological setting. Generalisation to unseen geological structures therefore remains largely unexplored. We introduce FlowersBench, a benchmark dataset of 5,000 two-dimensional, reservoir-scale CO$_2$ storage simulations across 244 structural geometries. The geometries are sampled from an in-house structural generator inspired by the FluidFlower experiments and Case B of the 11th Society of Petroleum Engineers Comparative Solution Project (SPE11B). Each simulation is run with Open Porous Media (OPM) Flow over a 50-year injection period and a 500-year post-injection monitoring period. Test geometries are withheld from training to assess generalisation to unseen structural geometries. Two additional subsets support evaluation under structural shift. The first extends the parameter ranges of the structural generator beyond those used for training, and the second introduces an unseen topology of multiple parallel faults. A baseline U-Net surrogate is trained to predict CO$_2$ gas saturation. In representative test cases, the surrogate recovers the main migration pathways, including lateral spreading beneath low-permeability layers and upward flow along fault damage zones, with errors concentrated near the plume boundary. Under both structural shifts, prediction error exceeds that on the held-out geometries, and the increase in relative error is greater for the unseen fault topology. FlowersBench is publicly available and provides a common basis for evaluating GCS surrogates across geological structures.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33335",
+      "code": "",
+      "notes": "",
+      "authors": "Farah Rabie, Hannah Menke, Florian Doster, Amy Gough, Ahmed H. Elsheikh",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Benchmark",
+        "modality": "Image"
+      }
+    },
+    {
+      "id": "resource-efficient-multimodal-fusion-for-early-rice-blast-forecasting-in-sustain",
+      "arxiv_id": "2611.33237",
+      "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
+      "abstract": "Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use. However, existing frameworks often suffer from high computational overhead and limited capability to model the complex spectral-temporal dependencies present in heterogeneous meteorological and remote sensing data. To address these challenges, this paper proposes a lightweight multimodal fusion framework comprising an attentive positional encoding-based Transformer and a convolutional neural network (CNN)-embedded gated recurrent unit (GRU) for efficient spectral-temporal representation learning. The attention-enhanced positional encoding assigns adaptive importance to sequential meteorological tokens, enabling effective modelling of temporal characteristics. In parallel, the lightweight CNN extracts discriminative spectral features, while the GRU captures temporal dynamics from remote sensing imagery acquired over two time-instances. A multimodal fusion layer integrates these heterogeneous representations to forecast rice blast risk 5-10 days before symptom manifestation across diverse agro-climatic zones. Extensive experiments demonstrate that the proposed framework outperforms state-of-the-art methods, achieving a validation accuracy of 96.93% and an F1-score of 95.79%. In addition to its predictive performance, the lightweight multimodal architecture substantially reduces computational complexity, inference latency, and carbon emissions, making it an energy-efficient solution for large-scale disease forecasting. The proposed framework provides a practical foundation for resource-efficient artificial intelligence in sustainable agriculture.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33237",
+      "code": "",
+      "notes": "",
+      "authors": "Shubhajyoti Das, Pritam Bikram, Arindam Biswas, Samrat Paul, Parimal Sinha et al.",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "a-description-derived-drug-drug-interaction-benchmark-reveals-split-dependent-mo",
+      "arxiv_id": "2611.32371",
+      "title": "A Description-Derived Drug-Drug Interaction Benchmark Reveals Split-Dependent Molecular Representation Rankings",
+      "abstract": "Drug-drug interaction (DDI) prediction is clinically important and poses a distinct challenge for molecular representation learning. Unlike single-molecule property prediction, DDI requires a predictor to compose two molecular representations into a relational outcome. DrugBank provides curator-authored DDI descriptions rather than ready-made categorical labels, so a categorical prediction target must first be derived from the text. We construct a dataset of DDI pairs by mapping processed descriptions to six text-derived categories and define a benchmark with four holdout regimes that restrict train-test chemical overlap from random pairs to scaffold-disjoint evaluation. We then use this benchmark to compare molecular fingerprints, pretrained sequence representations, and graph-derived features across five seeds and multiple classifier heads. Molecular fingerprints lead the high- overlap random split, whereas graph-derived representations lead the drug- and scaffold-holdout regimes, with the gap increasing as molecular overlap is restricted. Changing the classifier head affects absolute performance but not the relative representation ranking. These results show that representation rankings change with test-set novelty under a fixed description-derived label space.",
+      "venue": "two NeurIPS 2026",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32371",
+      "code": "",
+      "notes": "",
+      "authors": "Manel Gil-Sorribes, Isaac Filella-Merce, Alexis Molina",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Benchmark",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "real-package-wrong-controller-static-auditing-of-vendor-protocol-mismatches-in-l",
+      "arxiv_id": "2611.33227",
+      "title": "Real Package, Wrong Controller: Static Auditing of Vendor--Protocol Mismatches in LLM-Generated PLC Code",
+      "abstract": "Language models can generate Python that drives industrial protocols on programmable logic controllers, yet existing code-grounding checks ask whether an imported package or symbol exists rather than whether it suits the declared industrial target. We define \\emph{metadata-conditioned, import-level vendor--protocol incompatibility} and build \\textsc{Proteus-OT}, a label-free static verifier over a version-pinned graph of documented bindings. Across 883 generated scripts, 180 carry an import-level mismatch against the declared target (20.4\\%); restricting to single-vendor targets gives 16.3\\%, and additionally requiring the offending library to reach a protocol communication call gives 14.2\\%, which we read as conditional on the corpus metadata rather than on verified intent. None of the 28 adjudicable human control files carries one, a sample too small to estimate a prevalence. Within the balanced subset, 96.6\\% of mismatching scripts import packages and call methods that exist, so an existence baseline does not represent them, and every positive ships with an inspectable witness. We also audit machine-versus-human classification on the same corpus, where character $n$-grams reach macro-F1 1.000 under task, model and vendor-disjoint partitions and survive comment removal, an AST round trip and identifier anonymisation. The trailing newline present in 95.2\\% of human files and in none of the generated ones separates the classes on its own. Vendor--protocol consistency is a useful static audit target, whereas provenance classification on repository-labelled corpora is not authorship detection.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33227",
+      "code": "",
+      "notes": "",
+      "authors": "S M Zia Ur Rashid, Sazidul Islam Hira, Suman Rath",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "a-causal-energy-prior-for-learning-directed-acyclic-graphs",
+      "arxiv_id": "2611.33225",
+      "title": "A Causal Energy Prior for Learning Directed Acyclic Graphs",
+      "abstract": "Bayesian learning of directed acyclic graphs (DAGs) has long relied on non- or weakly informative priors, on the assumption that the information needed for an informative one is rarely available. In genetics and systems biology, annotation databases now make it possible to assemble a prior DAG before learning from data. Existing informative priors are local: they score a DAG arc by arc and cannot encode how interventions propagate along its paths. Thus, we propose the local-global energy prior (LGE), a Gibbs distribution over DAGs whose energy combines a local divergence from the prior DAG, the Structural Hamming Distance, and a causal one, the Structural Intervention Distance. We derive rules to calibrate its decay and the weight of the two divergences from the prior DAG alone. We quantify how much prior mass stays on the true DAG, and how much data overturn the prior, when the prior DAG is partially incorrect. In simulations, LGE improves both the structural accuracy of maximum a posteriori DAGs and the fit of the corresponding Bayesian networks to the true distribution over non- and weakly informative priors, even when half of the arcs of the prior DAG are wrong. We also showcase LGE on a gene regulatory network learned from single-cell kidney data.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.33225",
+      "code": "",
+      "notes": "",
+      "authors": "Marco Scutari, Noriaki Sato, Shuichi Kawano, Rui Yamaguchi, Seiya Imoto",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "eegjev-a-system-one-decision-model-and-benchmark-for-multi-task-eeg-question-ans",
+      "arxiv_id": "2611.32100",
+      "title": "EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering",
+      "abstract": "A single electroencephalographic (EEG) recording can support multiple decoding tasks. Fixed-label tests cannot show how EEG foundation models handle changing questions or options. We introduce EEGJev, a fast decision model that scores candidate answers in one pass. Our benchmark, EEGJev-Bench, covers six question types across 19 public EEG sources. We held the recording and options fixed while switching between questions about attributes paired during training, such as facial expression and the hand participants were asked to use. Across 13 test sources, EEGJev selected a label for the requested attribute with 99.70% accuracy (49.20% under uniform choice). Balanced accuracy for the specific answer was 62.04%. Its 95th-percentile response time was shorter than NeuroLM's on matched validation questions answered individually. EEGJev lets users switch decoding targets by changing the question. With EEGJev-Bench, researchers can test whether new decoders follow the question more reliably, identify the correct answer more often, or both.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-24",
+      "link": "https://arxiv.org/abs/2611.32100",
+      "code": "",
+      "notes": "",
+      "authors": "Dengzhe Hou, Kazunori D. Yamada",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
     }
   ]
 }
