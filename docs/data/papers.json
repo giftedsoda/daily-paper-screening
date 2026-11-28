@@ -326635,6 +326635,24 @@
         "category": "Benchmark",
         "modality": "Multimodal"
       }
+    },
+    {
+      "id": "omnimeld-enhancing-audio-visual-understanding-via-multi-teacher-on-policy-distil",
+      "arxiv_id": "2611.33861",
+      "title": "OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation",
+      "abstract": "Audio-visual understanding requires perceptual grounding, temporal understanding, and semantic inference. Multi-teacher distillation can consolidate these capabilities, but direct probability matching does not explicitly capture teacher prediction changes across audio-visual conditions. We introduce OmniMeld, a multi-teacher on-policy distillation method that integrates domain expertise through modality-response-guided distribution matching. We train four teachers covering grounding and correspondence, temporal dynamics and event structure, causal and inferential reasoning, and contextual and holistic understanding. Each sample is routed to its corresponding teacher for supervision conditioned on student-generated answer prefixes. We derive transport costs from teacher prediction changes over shared candidate tokens across audio-visual conditions, using optimal transport to match student predictions to those of the teacher under complete audio-visual input. We also construct OmniMeld-20K for domain-specialized teacher training. The dataset spans four capability domains, with responses structured into evidence, reasoning, and answer sections and verified through consistency checks and media-based review. Experiments on audio-visual and general video understanding benchmarks demonstrate competitive teacher performance among similarly sized open-source models. The student improves over its base model across all evaluated benchmarks and surpasses the teachers' base model on several benchmarks.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-11-25",
+      "link": "https://arxiv.org/abs/2611.33861",
+      "code": "",
+      "notes": "",
+      "authors": "Daili Hua, Yifan Dai, Bohan Zeng, Yuran Wang, Zihao Wu et al.",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
     }
   ]
 }
