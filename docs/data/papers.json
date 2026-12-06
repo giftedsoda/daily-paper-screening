@@ -364795,6 +364795,168 @@
         "category": "Method",
         "modality": "Multimodal"
       }
+    },
+    {
+      "id": "steelyourheart-catching-llms-taking-shortcuts-in-vulnerability-detection",
+      "arxiv_id": "2612.05531",
+      "title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+      "abstract": "Large language models (LLMs) are used to detect vulnerabilities and review security patches. In both tasks, a model may judge code safe because it contains a security check, or guard, without examining whether the check can be bypassed. Many vulnerability detection benchmarks primarily evaluate the correctness of model verdicts, without assessing whether their explanations correctly characterize the effectiveness of the guard. To address this gap, we introduce SteelYourHeart, a benchmark of 195 incomplete security fixes from 136 repositories. Each case provides code after an initial fix and uses a documented bypass closed by a follow-up patch as a reference for scoring model explanations. We evaluate four LLMs on the same cases in two settings. Both provide the vulnerability class and the relevant code, while patch review also presents the changes made by the initial patch as a proposed fix. Our evaluation shows that current LLMs do not reliably verify that a guard is complete. In detection, 36.4-71.3% of responses correctly identify the code as exploitable and explain a reference bypass. Verdict-only scoring raises these rates by 7.7-23.6 percentage points. In patch review, reference-matched rates rise to 65.6-77.9%. Yet in 22 of the 421 model-case pairs answered correctly in detection, the same model approves the incomplete patch in review. These results establish SteelYourHeart as a testbed for the final step of vulnerability detection, and show that verdicts can overstate detection performance and that gains in aggregate patch-review scores can conceal regressions on individual fixes.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05531",
+      "code": "",
+      "notes": "",
+      "authors": "Run Hao, Zhuoran Tan",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Benchmark",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "generation-of-cryptography-algorithms-using-ai-agents",
+      "arxiv_id": "2612.05468",
+      "title": "Generation of Cryptography Algorithms Using AI Agents",
+      "abstract": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05468",
+      "code": "",
+      "notes": "",
+      "authors": "Ashish Kundu, Ramana Kompella",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "observable-aligned-learning-estimation-under-distributional-and-dynamical-constr",
+      "arxiv_id": "2612.05448",
+      "title": "Observable-Aligned Learning: Estimation Under Distributional and Dynamical Constraints",
+      "abstract": "A surrogate can assign high frequencies to the wrong elastic chains and still reproduce the fraction above a threshold. A relaxation curve depends on the order of fluctuations. Our estimator evaluates either observable under a surrogate state or process law. Observable-Aligned Learning (OAL) constructs this law from a given descriptor. Generalized OAL compares candidate descriptors using environment-aligned target samples supplied without instance links, holding each map fixed across validation environments. We give conditions for certifying improvement over a historical target-only estimate even when several representations remain plausible. Descriptor selection improved on both sign selection and target history for red wine quality. Target history gave smaller distribution errors on rolling bike-rental data. In simulated chains, screening for threshold probability gave smaller threshold errors than screening for the full distribution. Cost savings at the required full-distribution accuracy remain unproven. In a switching process with a matching relaxation mode, screening on covariance reduced held-out covariance error relative to marginal screening, while its advantage over target history was inconclusive. At the shifted coordinate, the fixed descriptor beat covariance selection in every replicate.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05448",
+      "code": "",
+      "notes": "",
+      "authors": "Fu Li",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "coplan-interactive-floorplan-co-design-with-structured-spatial-reasoning-and-ada",
+      "arxiv_id": "2612.05197",
+      "title": "CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory",
+      "abstract": "Floorplan design involves repeated discussions between users and designers as they clarify requirements and revise layouts together. We refer to this process as interactive floorplan co-design. Each revision must satisfy the latest request, preserve compatible earlier requirements, and coordinate changes to room geometry and openings. Existing methods perform well on generation and reconstruction but struggle to follow evolving instructions. To address this gap, we introduce CoPlan, a training-free large language model (LLM) workflow. Its Geometry-Semantics-Feedback Representation (GSFR) links instances, relations, and intentions to geometric checks and localized feedback, supporting relational reasoning and instance-level revisions. To reconcile evolving requirements and reuse applicable experience, Adaptive Spatial Memory (ASM) maintains active requirements, records unresolved conflicts for clarification, and consolidates validation-backed experience into conditional lessons. For floorplan evaluation, previous studies use IoU and FID to assess overlap and visual similarity, and graph edit distance (GED) to compare connectivity. These metrics do not directly evaluate requirement satisfaction or geometric validity, and connectivity agreement alone does not establish functional usability. We therefore introduce the Interactive Floorplan Co-Design (IFCD) benchmark and a reference-free evaluation framework covering these dimensions. On RPLAN and CubiCasa5K, CoPlan improves requested-edit satisfaction, retention, and functional usability over the evaluated LLM baselines. CoPlan also achieves the highest generation IoU among the evaluated LLM methods.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05197",
+      "code": "",
+      "notes": "",
+      "authors": "Mingchen Gao, Tianyou Bai, Zixiang Zhang, Cheng-Lin Liu, Yan-Ming Zhang",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors",
+      "arxiv_id": "2612.05082",
+      "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+      "abstract": "Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and model inference. We introduce LLMDP-U, which uses an LLM as a detector compiler: from a statistical profile of a reference prefix and a numerical interface, it generates and validates a series-specific Python program that emits multiple continuous anomaly scores. The retained program then executes without further LLM calls, and a fixed label-free rank fusion produces the final score. Evaluated offline and transductively on TSB-AD-U Eval-350, Opus-compiled programs achieve 0.5498 Average VUS-PR, a +0.0500 gain over a no-LLM Canonical Program and the third-highest result on the leaderboard. Performance increases from Haiku to Sonnet to Opus under a shared protocol, while a matched-size exhaustive primitive bank does not reproduce the Opus gain. An audit of 1,194 programs reveals recurring profile-conditioned activity, persistence, and value-support mechanisms. Together, these results establish detector programming as a third design point between fixed numerical detectors and recurring foundation-model inference: adaptation is compiled into a persistent, inspectable artifact, while score execution remains numerical.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05082",
+      "code": "",
+      "notes": "",
+      "authors": "Ziqi Zhu, Guanghui Wang, Zhihao Lin, Hao Huang, Bing Zhu et al.",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "dynamic-prediction-of-diagnostic-success-for-formative-triage-in-ai-simulated-pa",
+      "arxiv_id": "2612.05076",
+      "title": "Dynamic Prediction of Diagnostic Success for Formative Triage in AI-simulated Patient Encounters",
+      "abstract": "AI-simulated patients allow medical students to practise clinical reasoning while generating digital records of dialogue, notes, reflections and platform actions. Assessing clinical reasoning during these encounters remains challenging because final diagnoses provide limited information about reasoning processes, whereas direct observation is resource-intensive. Whether these digital records can provide signals for formative support before encounter completion remains uncertain. We examined whether dynamic predictive modelling could function as a triage mechanism for formative review by repeatedly estimating, as each student's record accumulated, the probability of diagnostic non-success, defined as a final differential diagnosis that did not fully identify the case reference diagnoses. We retrospectively developed and validated case-specific models using 5,338 records from 718 students across eight diagnostic cases at two Chinese medical schools. Students had up to 120 minutes per case, with estimates updated every five minutes. Student-grouped nested cross-validation yielded AUCs of 0.665-0.857 at 60 minutes and 0.746-0.910 at 120 minutes. After recalibration, 60-minute estimates had calibration slopes of 0.891-1.033. Across the eight cases, mean 120-minute cross-school AUCs were 0.831 and 0.733 after larger- and smaller-cohort training, respectively. Recalibration with target-school outcomes improved calibration after model transfer. The locally validated estimates could help instructors prioritise ongoing encounters for educator review and could also provide a basis for prospective evaluation of model-triggered, process-focused support. Future studies should determine whether model-guided review or support improves learning while preserving students' responsibility for diagnostic reasoning.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05076",
+      "code": "",
+      "notes": "",
+      "authors": "Xinyu Li, Zijian Li, Mengyu Xia, Luzhen Tang, Jiaqi Xu et al.",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "r-3-seg-relate-refine-and-retrospect-for-open-vocabulary-road-scene-segmentation",
+      "arxiv_id": "2612.05079",
+      "title": "R$^3$-Seg: Relate, Refine, and Retrospect for Open-Vocabulary Road-Scene Segmentation",
+      "abstract": "Open-vocabulary road-scene segmentation, gaining much attention in autonomous driving recently, requires generalization to both unseen categories and new visual domains. However, appearance shifts can disrupt the pretrained alignment between pixel features and category semantics. Supervision over a limited set of categories can also bias adaptation toward supervised classes. To address these challenges, we propose R$^3$-Seg, a model that uses category relations to transfer semantic knowledge beyond supervised classes, while preserving pretrained pixel-semantic alignment. It integrates a graph attention network, refinement of pixel-category alignment, and cross-view knowledge retrospection to enhance cross-domain and unseen-category generalization. Across the Cityscapes, ACDC, BDD100K, and Mapillary Vistas datasets, R$^3$-Seg obtains average mIoUs of 59.92% and 62.07% under the inductive and transductive protocols, respectively. Both averages are the highest among the compared methods. Meanwhile, R$^3$-Seg retains over 95% of its clean-input mIoU under an 80% reduction in either brightness or contrast, which demonstrates strong stability and robustness.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.05079",
+      "code": "",
+      "notes": "",
+      "authors": "Dianyu Yin, Guanxi Fu, Mengfan Liu, Xuefei Yu, Hesheng Wang",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Image"
+      }
+    },
+    {
+      "id": "compensating-for-time-delay-in-risk-sensitive-teleoperation",
+      "arxiv_id": "2612.06236",
+      "title": "Compensating for Time Delay in Risk-Sensitive Teleoperation",
+      "abstract": "Teleoperated robots are subject to bidirectional network delay: the operator's downlink observations and uplink commands reach their destinations late. This work posits that operators compensate for the downlink delay by forming an uncertain belief about the undelayed state and choosing a risk-sensitive action for that state. The robot must then compensate for the uplink delay by using a human model to predict the operator's undelayed action. Because the state is uncertain, every operator action is a decision under risk. Human models that assume a (noisy-)rational operator or require substantial prior data do not account for the operator's risk preferences, which can lead to robot execution that is misaligned with the operator. This paper extends Risk-Sensitive Theory of Mind (RS-ToM) to continuous state and action spaces and uses it to compensate for the uplink delay in line with the operator's risk preferences. A finite set of Soft Actor-Critic policies, each conditioned on a point in a space of Cumulative Prospect Theory parameters, is mixed at runtime to predict actions across a continuous spectrum of risk-sensitive behavior, and a confidence-gated shared control strategy fuses this prediction with the delayed command. Simulated experiments show that Bayesian linear regression (Bayes-LR) is the most accurate approach to mixing the policies. In a between-subjects study, N = 14 participants teleoperated a TurtleBot 4 while either an RS-ToM or a risk-neutral partner compensated for the delay. Compared with the risk-neutral partner, the RS-ToM partner agreed more closely with operator commands, was perceived as more aligned with their risk preferences, was viewed as more trustworthy, and built trust over time, without degrading task performance.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.06236",
+      "code": "",
+      "notes": "",
+      "authors": "Mason O. Smith, Ash Srivastava, Chinmay Amrutkar, Wenlong Zhang",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": ""
+      }
+    },
+    {
+      "id": "toccata-scaling-dexterous-hand-object-tracking-with-physics-simulation-gradients",
+      "arxiv_id": "2612.06199",
+      "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+      "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show model gradients aligned with the simulator in every contact phase, higher success than PPO with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-03",
+      "link": "https://arxiv.org/abs/2612.06199",
+      "code": "",
+      "notes": "",
+      "authors": "Tianhao Zang, Pengfei Zhou, Hanyu Zhou, Haidong Huang, Shixuan Chen et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
     }
   ]
 }
