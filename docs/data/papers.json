@@ -397177,6 +397177,708 @@
         "category": "Benchmark",
         "modality": "Text"
       }
+    },
+    {
+      "id": "learning-to-prune-lifted-dfas-for-automated-temporal-planning",
+      "arxiv_id": "2612.17144",
+      "title": "Learning to Prune: Lifted DFAs for Automated Temporal Planning",
+      "abstract": "Automated planning is a foundational area of AI whose goal is domain-independent problem solving. This generality comes at a cost: scalability is a long-standing issue. A recent trend addresses it by using machine learning to automatically specialize planners for a given domain, typically by learning search guidance such as heuristics or ranking functions.\n  In this paper, we propose a framework that instead learns pruning rules, expressed as collections of Deterministic Finite Automata (DFA), from a dataset of plans and ``bad'' traces. We introduce two object-abstractions that let us learn and monitor a set of DFAs at the lifted level, generalizing to an arbitrary number of objects. Our approach is defined for temporal numeric planning and builds on standard automata-learning techniques. Experiments demonstrate its effectiveness across a variety of benchmarks.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.17144",
+      "code": "",
+      "notes": "",
+      "authors": "Kush Grover, Alessandro La Farciola, Mattia Guiotto, Nicola Saccomanno, Andrea Micheli",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "when-agent-responses-shape-what-follows-safety-in-a-deployed-ai-teammate",
+      "arxiv_id": "2612.17122",
+      "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+      "abstract": "Safety evaluation typically asks whether an AI system responds safely to a harmful user input. For agents that interact with users over many turns, a response can also shape the interaction that follows. We study this problem in a language-model-based, voice-enabled AI teammate deployed in a commercial multiplayer game. Auditing Korean and English interactions from the live service, we find that the main gap in the deployed safety specification was not a missing category of harmful content, but how the agent participated in the interaction: it sometimes repeated unsafe speech, accepted problematic relational roles, or made commitments that later resurfaced in ordinary gameplay. We revise the specification accordingly and evaluate whether models can continue safely from reconstructed production histories. When the agent has maintained the safety boundary, increasing user pressure has relatively little effect on harmless-response rates. In contrast, safety degrades sharply as earlier agent failures make up more of the history, even for capable models given the revised specification, and even when those failures are the model's own. A further test suggests that redacting such failures from the history can help. Long-horizon safety thus depends not only on responding safely to the current user, but also on the interaction state an agent's own behavior helps create.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.17122",
+      "code": "",
+      "notes": "",
+      "authors": "Sue Hyun Park, Minkyoung Park, Byeongju Kim, Seohyeon Jung, Youngin Cho et al.",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Benchmark",
+        "modality": "Audio"
+      }
+    },
+    {
+      "id": "cafe-cost-efficient-agentic-explanation-of-sae-features-via-stagnation-aware-ear",
+      "arxiv_id": "2612.17119",
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "abstract": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff rule to terminate unproductive refinement and uses TokenChange as complementary output-side evidence for terminal verification. CAFE, this automated SAE feature explanation framework, is evaluated on SAEs from different model families with multiple runs. The extensive experiments show that CAFE can substantially reduce token consumption for iterative explanation workflows while maintaining competitive explanation quality, compared to the existing iterative agentic baselines. Further ablations show that stagnation-aware handoff reduces token consumption relative to longer fixed iteration budgets, while additional TokenChange evidence mostly benefits explanation quality. Overall, CAFE achieves a favorable trade-off between explanation quality and token consumption.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.17119",
+      "code": "",
+      "notes": "",
+      "authors": "Jiaojiao Han, Zhenjie Wan, Xiujin Liu, Jinman Zhao, Minghao Guo et al.",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "from-vibe-coding-to-verified-coding-a-case-study-in-human-architected-ai-assiste",
+      "arxiv_id": "2612.16993",
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "abstract": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workflow in a brown-field case study of adding Qwen3-30B-A3B Mixture-of-Experts (MoE) inference to nano-vLLM, a pedagogical vLLM fork, which requires composing grouped-query attention (GQA), tensor (TP), expert (EP), and data (DP) parallelism, and a fused-MoE Triton kernel.\n  (1) A verified microbenchmark suite: nine hand-implemented subcomponents, each with an AI-drafted Verus contract specifying shape, dtype, and routing/sharding invariants, machine-checked by Verus and human-audited against the implementation; the artifact is open source. (2) A composition theorem: the composed MoE variants refine a common reference semantics in the Verus model and satisfy four global properties (completeness, disjointness, data-race and deadlock freedom); it certifies two equivalent block-level replacements: a fused Triton kernel for the per-expert FFN loop, and a single all-reduce for three all-to-alls in the EP schedule at dp=1. (3) An agent-composed integration: given the components and their contracts, a coding agent builds the end-to-end nano-vLLM model, matching vLLM's GSM8K accuracy. The certified-equivalent variants yield up to 1.43x end-to-end speedup (1.24x from the fused kernel, 1.15x from the single all-reduce), while production vLLM's hand-tuned kernels remain 1.5-2.6x faster at matched accuracy.\n  This work demonstrates an approach for using AI models to build verifiable critical-system software, such as model inference infrastructure.",
+      "venue": "Neurips 2026",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16993",
+      "code": "",
+      "notes": "",
+      "authors": "Jun Yang, Wei Zhang, Kexin Pei, Shyam Ramji",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "physduo-learning-self-and-pairwise-contact-dynamics-for-compositional-multi-obje",
+      "arxiv_id": "2612.16958",
+      "title": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation",
+      "abstract": "Neural rigid-body simulation offers the flexibility and efficiency of learned dynamics, but often falls short of classical physics simulation in compositionality and fine-grained collision modeling. To bridge this gap, we introduce PhysDuo, a compositional neural point-cloud simulator that combines the strengths of both paradigms by learning reusable self-dynamics and pairwise contact dynamics from single-object and two-object trajectories, respectively. The timestep-conditioned self-dynamics model autoregressively predicts each object's motion under gravity and floor contact. With this model frozen, the pairwise contact model learns coupled motion responses, constrained by linear momentum and controlled by learned contact gating. During pairwise training and rollout, collision detection identifies contact along the self-predicted motion, and learned pairwise responses revise the predicted positions and angular velocities for autoregressive propagation. During multi-object inference, these responses sequentially update the states of interacting objects, allowing subsequent pair evaluations to account for earlier responses. PhysDuo enables generalization to unseen numbers of objects, while timestep conditioning supports simulation across different time-step sizes. Experiments on MOVi benchmarks demonstrate improved multi-object simulation accuracy and physical plausibility compared with existing neural simulators. We further demonstrate zero-shot generalization to complex scenes containing up to 1,219 objects without additional training.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16958",
+      "code": "",
+      "notes": "",
+      "authors": "Zhuoman Liu, Shufan Sun, Chen Wang, Yin Yang, Jiatao Gu et al.",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": ""
+      }
+    },
+    {
+      "id": "current-data-and-evaluation-practice-fail-to-show-whether-content-based-detectio",
+      "arxiv_id": "2612.16595",
+      "title": "Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works",
+      "abstract": "LLM-generated content is increasingly common on social media, rising concern over large-scale manipulation through advanced bots. AI-detectors are remarkably effective at detecting LLM-generated texts, and thus hold promise for detecting such social media bots. However, the length of social media posts is often well below the threshold above which AI-detectors are reliable. For this reason, social media bot detectors also exploit other modalities, such as network connectivity, profile information, and measures of coordination between suspected accounts.\n  Although the use of such other modalities is important, we argue it is important to assess how much the text modality by itself can contribute to LLM-era bot detection, as a function of the number of posts available. Understanding this is important to enable the design of bot detection systems that maximally exploit post texts, and that are robust against current or future campaigns that better evade detection through other modalities.\n  Unfortunately, we find that the currently available benchmark datasets and evaluation practices are insufficient for assessing how effective LLM-era bot detectors are at exploiting post texts. We put forward four criteria any useful benchmark dataset must satisfy, and find that none of the existing ones satisfy all four. Furthermore, we suggest five design choices that must be made in an evaluation pipeline. To enable robust interpretation of the evaluation result, these must be reported, but that is rarely done in practice.\n  We conclude our paper with concrete improvements in evaluation practices of text-based LLM-era bot detectors.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16595",
+      "code": "",
+      "notes": "",
+      "authors": "Nan Li, Bo Kang, Tijl De Bie",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Benchmark",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "physcoder-monocular-video-to-simulation-via-agentic-algorithm-discovery",
+      "arxiv_id": "2612.16566",
+      "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+      "abstract": "Converting real monocular videos into physically grounded simulations offers a scalable way to create realistic environments for physical AI. The task is challenging, requiring the estimation of interdependent geometry, object poses, camera parameters and latent physical properties across scenes with diverse objects, occlusions and camera motion. Hand-designed pipelines are numerically precise but fail to generalise across scenes, whereas agentic approaches can flexibly adapt to individual videos but struggle to set numerical scene values directly, limiting their precision. We propose PhysCoder, a learnable agent that casts video-to-simulation as the iterative refinement of a reconstruction algorithm by an off-the-shelf coding agent. PhysCoder features two key innovations: (i) Search over algorithms, where instead of guessing scene parameters directly, the agent reconfigures, composes and writes numerical methods that fit all scene values to low-level visual features (depth maps and cameras, with the masks and meshes of objects and surfaces); and (ii) Numerical feedback, which compares rendered simulations with these features for every object and frame alongside step-level diagnostics, enabling the agent to identify reconstruction errors and refine the corresponding numerical algorithms without relying on a VLM to perceive subtle visual differences. On a new testbed of 100 synthetic rigid-body videos from CLEVRER, Physion++ and PhysInOne, covering multi-object collisions, motion-revealed physical properties and diverse everyday scenes, PhysCoder outperforms both its hand-designed initial algorithm and an agent that sets scene values directly from the video, on all evaluated metrics, reducing position error by 42% and object-scale error by 10% relative to the former, and by $2.6\\times$ and $2.9\\times$ relative to the latter. Code is available at https://github.com/davidfox-66/PhysCoder",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16566",
+      "code": "https://github.com/davidfox-66/PhysCoder",
+      "notes": "",
+      "authors": "David Fox, Kevin Qinghong Lin, Raul Santos-Rodriguez, Mauro Comi, Philip Torr et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Video"
+      }
+    },
+    {
+      "id": "sok-shadow-it-shadow-ai-and-the-shift-from-artefact-centred-to-execution-path-as",
+      "arxiv_id": "2612.16546",
+      "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+      "abstract": "Shadow AI is often characterised as an extension of Shadow IT, yet it remains unclear whether the assumptions, risks, and governance controls developed for Shadow IT adequately apply to the unauthorised use of generative and agentic AI systems. This paper presents a Systematisation of Knowledge comparing Shadow IT and Shadow AI across organisational, security, and governance literature. Our synthesis shows substantial continuity in the drivers of shadow use and in security and governance concerns, meaning traditional Shadow IT controls, including service discovery, identity management, data protection, supplier review, and sanctioned alternatives, remain largely applicable. However, we find that for some Shadow AI uses, service- or artefact-level visibility provides only partial assurance because security and governance properties depend on the capabilities, permissions, connections, context, outputs, and actions realised in a use. We therefore introduce the \\textit{AI-use instance} as the primary unit of analysis and propose an \\textit{execution-path assurance framework} for tracing how an AI use acquires capability, accesses resources, exercises privilege, and influences downstream actions. This perspective helps security, risk, and governance teams distinguish where established controls suffice and where additional execution-path visibility is required. Finally, we highlight open questions concerning how AI-use instances can be monitored, assured, and governed, particularly how organisations can achieve sufficient execution-path visibility to assess consequential AI activity without disproportionate monitoring or privacy intrusion.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16546",
+      "code": "",
+      "notes": "",
+      "authors": "Tooba Aamir, Mohan Baruwal Chhetri, Marthie Grobler, Shahroz Tariq, Chandra Thapa",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Survey",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "dtbrain-a-seven-faculty-cognitive-substrate-multi-faculty-derivation-and-self-mo",
+      "arxiv_id": "2612.16502",
+      "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+      "abstract": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16502",
+      "code": "",
+      "notes": "",
+      "authors": "Kudakwashe Dube",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "shd-meis-when-to-limit-and-when-to-debunk-an-online-rumor",
+      "arxiv_id": "2612.16489",
+      "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor",
+      "abstract": "Containing an online rumor requires deciding when to limit its visibility and when to rebut it. Models that treat the discussion as one stream of messages do not show which part of it an intervention changes. This paper views the discussion as Fourier analysis views a waveform, as a weighted superposition of components, and proposes SHD-MEIS, which estimates the components and schedules interventions on them. SHD-MEIS has three parts. The spectral-Hawkes decomposition (SHD) writes the intensities of spreading and doubting messages as the response to the original post plus waves triggered by earlier messages, multiplied by a daily rhythm whose logarithm is a Fourier series, with spreading suppressed by visible doubt. On the fitted decomposition, a throttling window lowers the weights of the spreading components and a debunk post injects a wave of doubt, so containment becomes a scheduling problem under operational limits. The matrix-based evolutionary intervention scheduler (MEIS) encodes a schedule as a channel-by-time matrix, starts from a leverage map that measures when each action pays, and evolves schedules with operators that keep windows and posts intact. The schedules found act at once, follow the rhythm of attention and debunk sparingly and early. On held-out Weibo rumor cascades, MEIS approaches an exhaustive search of throttling windows at a small fraction of its evaluations and outperforms greedy, rule-based and general-purpose optimizers; given its leverage-guided start, differential evolution reaches the same level, so the leverage map carries over to other optimizers.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16489",
+      "code": "",
+      "notes": "",
+      "authors": "Jun Zhang, Xiao-Kun Wu, Tong Qian",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "activity-recognition-using-multimodal-data-and-artificial-intelligence-applicati",
+      "arxiv_id": "2612.16417",
+      "title": "Activity Recognition Using Multimodal Data and Artificial Intelligence: Application to the Detection of the Impact Moment in Human Falls",
+      "abstract": "Global demographic aging is accompanied by a significant increase in falls among elderly people, the second leading cause of accidental death in this population. This thesis proposes innovative approaches for precise detection of the impact moment during falls, focusing on identifying the exact instant of ground contact to reduce false alarms and optimize emergency response. Our first contribution establishes a robust baseline using classical machine learning techniques with careful selection of discriminant inertial variables, achieving 99.5% accuracy. The second contribution improves the UP-Fall dataset and constructs a new 3D skeletal dataset with precise impact annotations, publicly available via Zenodo. The third contribution presents a hybrid STGCN-GRU-BiLSTM architecture for enhanced spatio-temporal modeling of 3D skeletal data. Our major contribution, Hypergraph-Mamba, integrates hypergraphs with selective state-space models, capturing higher-order relationships efficiently. Its lightweight variant, DistillH-Mamba, preserves essential spatio-temporal knowledge while reducing inference time by 73.8%, enabling deployment on embedded devices. Experimental validations on multiple datasets demonstrate the robustness and generalization of our approaches, providing accurate, efficient, and deployable systems for medical surveillance and fall management in elderly care.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16417",
+      "code": "",
+      "notes": "",
+      "authors": "Tresor Y. Koffi",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "b-mem-belief-grounded-procedural-knowledge-use-for-llm-agents",
+      "arxiv_id": "2612.16400",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "abstract": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforcement learning, B-MEM achieves state-of-the-art performance, reaching an average success rate of 98.8\\% on ALFWorld and a score of 90.3 on WebShop. Integrated into a production-grade CLI agent, B-MEM also improves performance on SkillsBench with skills retrieved in the wild. These findings suggest that grounding skill adaptation in an explicit belief state enables agents to use skills more reliably.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16400",
+      "code": "",
+      "notes": "",
+      "authors": "Minsung Kim, Nakyeong Yang, Kang-il Lee, Seunghyun Yoon, Minbeom Kim et al.",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "cost-aware-active-diagnosis-and-trustworthy-causal-experience-reuse-for-failure-",
+      "arxiv_id": "2612.16358",
+      "title": "Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
+      "abstract": "CFD agents can detect solver failures and incorrect simulation results, yet selecting an effective repair remains difficult when similar symptoms arise from different causes. Repeated trial and error wastes computation, while reusing successful repairs without checking their causal basis can propagate unnecessary changes and incorrect diagnoses. We present a plug-in that combines Cost-Aware Active Diagnosis (CAAD) with Trustworthy Causal Experience Reuse (TCER) to improve failure recovery within a finite computational budget. CAAD constructs compatible joint root-cause hypotheses and updates their probabilities using observed evidence and intervention outcomes. It selects diagnostic trials or direct repairs by balancing expected information gain and recovery probability against estimated CFD cost. TCER stores intervention-supported experience and applies separate trustworthiness and applicability gates before reuse. The plug-in is integrated into CFD Forge, which retains responsibility for simulation execution and acceptance checks. Evaluation covers five main failure cases, seven supplementary cases, and experience-transfer tests in supersonic forward-facing-step and converging-diverging nozzle flows. CAAD recovers all five main cases, compared with three for the original CFD Forge agent, and reduces cumulative CFD runtime by 53.9%. In the positive-transfer test, TCER reduces interventions from three to one. In the negative-transfer test, it prevents an inapplicable joint-fault explanation from being reused and reduces CFD runtime by 49.4% relative to ordinary repair-memory reuse. These results demonstrate that cost-aware diagnosis and gated causal experience reuse improve recovery success and reduce computational cost.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16358",
+      "code": "",
+      "notes": "",
+      "authors": "Yutong Li, Yong Yu, Jianqiao Yu",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "auditing-biological-plausibility-claims-in-neural-architectures-with-structural-",
+      "arxiv_id": "2612.16348",
+      "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
+      "abstract": "Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We propose a claim-specific audit that pairs each hypothesis with a measured object, metric, control, and failure mode. The assays measure exact-zero structural sparsity, degree heterogeneity, weighted reciprocity, spectral scale, intrinsic timescales, same-input visual alignment, and correlations between in-degree and timescale. We audit dense language models, visual Transformers, Transformer-equivalent Hopfield retrieval, independently trained static-memory Hopfield models, Brain Dragon Hatchling (BDH), and FORCE and topology-constrained recurrent networks, using biological references from C. elegans, mouse V1, MICrONS, and Allen Mouse resources. Dense weights fail basic anatomical tests. On shared visual stimuli, models show above-random representational alignment with mouse V1 and weak linear prediction of neural responses. Sparse recurrent baselines have sparser wiring, while their in-degree-timescale correlations remain weak or negative. BDH shows a learned positive correlation between effective in-degree and timescale across seeds and on held-out text, supported by permutation and random-initialization controls. Across language and vision, we analyze the retrieval matrix and retrieved content separately. HopfieldLM correlations vary across seeds, whereas ViTH consistently shows positive routing correlations and negative retrieved-content correlations. The audit makes biological plausibility claims testable at the level of individual measurements.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16348",
+      "code": "",
+      "notes": "",
+      "authors": "Yosuke Miyanishi, Toshihiro Ota, Keita Mitani",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "changing-only-the-final-selection-rule-in-prompt-search-a-descriptive-study-and-",
+      "arxiv_id": "2612.16329",
+      "title": "Changing Only the Final Selection Rule in Prompt Search: A Descriptive Study and a Preregistered Replication",
+      "abstract": "Automatic prompt optimisers end by returning one candidate from a pool of scored candidates. On an imbalanced classification task this last step decides how the minority class is treated. We compared two rules for selecting the final prompt from each completed search, validation accuracy and balanced validation accuracy, applied to the same pool, and compared the two picks of each search on the same test rows. Both studies use GEPA with one proposer and two related 1.7B models, Qwen3-1.7B-Longevity and its base model Qwen3-1.7B. Study L (24 searches per model, one imbalanced LongevityBench task) is descriptive, because two binding deviations changed the executed software after its freeze. In it the two rules returned different text in 43 of 48 searches, and 43 of 48 searches met the registered good-change endpoint (higher minority recall, balanced accuracy not lower by more than 0.05). Study R is a preregistered confirmatory replication on a binary question about medical abstracts; in its recorded workflow the public test split was first fetched after the searches and both picks had been registered. Its pooled tests did not reach the registered threshold: 33 of 56 control searches met the good-change endpoint and 33 of 56 lowered majority recall, against 36 needed for each, so neither hypothesis was rejected. Under the registered rule both misses are inconclusive, and the registered substantive-replication field is NO. The tuned model met both registered per-model criteria: its two picks differed in 27 of 28 searches, with a mean change in minority recall of 0.162 (95% interval 0.138 to 0.185). In the base model the two rules chose the same candidate in 22 of 28 searches. Descriptively, in every search of study L and every control search of study R whose picks differed, minority recall rose and majority recall fell. Neither study shows that the balanced pick discriminates better.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16329",
+      "code": "",
+      "notes": "",
+      "authors": "Bowen Xu, Jiaying Li, Boyu Chen",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "harnessweaver-continual-self-improvement-through-task-conditioned-harness-compos",
+      "arxiv_id": "2612.16328",
+      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+      "abstract": "Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through task-conditioned model routing and harness composition without training model parameters. At task time, the Weaver uses accumulated evidence to select an executor and compatible components from a typed Living Pool. Between rounds, it proposes model, harness, or joint revisions according to failure mechanisms and uses execution-based validation to admit persistent updates. On ALFWorld and Omni-MATH, pre-adaptation references distinguish first-encounter transfer to new batches from within-batch evolution on repeated tasks. HarnessWeaver raises the equal-weight macro-average first-encounter success from 31.5% for the pre-adaptation reference to 56.8% (+25.3 points), outperforming ACE with the default 9B executor (39.1%) by 17.7 points. In protocol-matched single-surface controls across both benchmarks, Full outperforms both Harness-only and Model-only on first-encounter and final-round success (58.6%/81.4% on ALFWorld and 55.0%/65.0% on Omni-MATH), while also reducing total online tokens on Omni-MATH by 65.5% and 21.9%, respectively. These results show that reusable model--harness assemblies can serve as units of adaptation that connect accumulated experience, selective revision, and subsequent execution into a continual self-improvement process.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16328",
+      "code": "",
+      "notes": "",
+      "authors": "Xiaoqian Zhang, Jiacheng Yao, Pujun Zheng, Chenyang Gu, Yufeng Duan et al.",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "seek-math-engineering-long-term-mathematical-research-with-humans-and-ai",
+      "arxiv_id": "2612.16233",
+      "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
+      "abstract": "AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months: attempts fail, lemmas are shared and revised, and keeping track of what is established, what was tried, and what a revision affects becomes the main difficulty. We introduce SEEK (Science Exploration Engine Kernel), which applies software engineering principles to long-term research by humans and AI agents, and SEEK-MATH, its open-source implementation for mathematics. SEEK-MATH atomizes two things. Its ontology makes each claim, definition, assumption, idea, and proof attempt a separate versioned object with typed links. A statement acts as an interface and its proof as an implementation, so a new proof leaves dependent results untouched, while a changed statement is traced to every result that uses it. Agent work is split into small steps, each on one target in a fresh session, and fixed rules choose what runs next and check each report. We apply SEEK-MATH to two projects: a human-guided classification in geometric analysis, extended four times into a 59-page manuscript, and a 32-day largely autonomous project in which agents switched routes and reused results to prove a new $α$-Einstein existence theorem.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16233",
+      "code": "",
+      "notes": "",
+      "authors": "Mingshuo Liu, Xiangwei Peng, Tianhao Wang, Xiaokang Wang, Xu Zhuang et al.",
+      "tags": {
+        "topic": "AI for Math",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "automind-dcad-precise-geometric-question-answering-on-engineering-drawings-with-",
+      "arxiv_id": "2612.16158",
+      "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
+      "abstract": "Vision-language models struggle to recover precise geometry from rasterized engineering drawings. We introduce AutoMind-DCAD, which combines rendered drawings with their native Drawing Exchange Format (DXF) representations for geometric question answering. DXF entities are serialized into compact geo tokens using base-1000 numeric encoding. These tokens enter the backbone's input sequence, while a bidirectional GeoEncoder supplies geometric memory through zero-initialized gated cross-attention. An eight-stage curriculum progressively develops numerical decoding, entity retrieval, and cross-modal grounding. We also construct the DeepGeoCAD benchmark from 904 real drawings, with color-anchored geometric questions and programmatically computed answers. On its 290-question held-out geometric test set, AutoMind-DCAD achieves 82.1% accuracy, compared with 79.0% for a raw-DXF text baseline fine-tuned on the same backbone and data, and 67.2% for zero-shot Qwen3.8-Max.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16158",
+      "code": "",
+      "notes": "",
+      "authors": "Shuiqing Liu, Ying Jiang, Yang Yang, Yuming Li, Jicheng Zhao et al.",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "a-novel-toulmin-knowledge-graph-framework-for-addressing-ill-posed-problems-in-g",
+      "arxiv_id": "2612.16149",
+      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "abstract": "Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search returns passages, not arguments, and a general-purpose language model asked the same question answers fluently while silently inventing or misattributing the underlying evidence, a failure mode familiar from hallucination studies (Ji et al., 2023). We build, from 47 sedimentology and stratigraphy documents, a knowledge base that stores both entity-level knowledge (15,961 entities, 24,765 relations) and an argument layer of 1,470 Toulmin-style claims with 2,144 evidence spans, of which 97.5% are matched verbatim to the source text, plus 1,805 cross-paper stance judgements (292 supporting, 44 contradictory). We then evaluate six retrieval conditions that differ only in what is placed in the context window: no context, text chunks, chunks plus graph, chunks plus graph plus claims, chunks plus claims, and an oracle that receives the evidence known to be relevant. Forty cross-paper questions in five categories are answered by a locally served 27B model and scored blind by an independent LLM judge whose re-rating correlation is r = 0.94. Closed-book answers contain at least one factual error in 75% of cases despite near-identical length and coverage. Adding a graph raises the score from 7.00 to 7.90 (of 15) and adding the claim layer to 8.75, halving the error rate to 35%. The oracle reaches 12.85, so the remaining gap is one of evidence recall rather than reasoning. We release the code, the prompts and the derived claim records, and we discuss what these results imply for evidence synthesis in sedimentology.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16149",
+      "code": "",
+      "notes": "",
+      "authors": "Yixin Wu, Haipeng Li, Jin Ning",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "adaptive-memory-augmented-large-multimodal-model-for-unified-video-segmentation-",
+      "arxiv_id": "2612.16148",
+      "title": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+      "abstract": "Multimodal large language models exhibit powerful open-ended reasoning for images and short videos. Yet for video segmentation and understanding, existing approaches mostly depend on instant observations or implicit temporal propagation within the backbone, failing to explicitly and efficiently leverage task-related historical visual cues. The limitation is aggravated under difficult conditions such as appearance shifts, occlusion, rapid motion and distracting objects. To mitigate this issue, we present an adaptive memory-augmented multimodal large model for video segmentation and understanding. We store previous observations in an object-centric memory bank and adopt a task-conditioned sparse retrieval scheme, which selectively fetches the most pertinent object-level historical features guided by current instructions and segmentation goals, eliminating costly dense attention over full history. Further, an adaptive gated fusion module dynamically adjusts the weight of retrieved historical information to filter out irrelevant content and prevent noise buildup. For better performance without hurting base-model robustness, we generalize query-driven temporal evidence usage for diverse tasks: object-centric memory retrieval for segmentation and adaptive visual resource allocation for video understanding. This plug-and-play memory component can be seamlessly embedded into general multimodal video systems. Comprehensive evaluations yield steady improvements over competitive baselines on various video segmentation and understanding benchmarks, with prominent boosts for hard cases suffering from occlusion, appearance variation and severe distractors. Our code is available at https://github.com/18180000/AMaSa2VA.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16148",
+      "code": "https://github.com/18180000/AMaSa2VA",
+      "notes": "",
+      "authors": "Jingfeng Gou, Zhengyuan Cao, Chengrui Lu, Jisheng Dang, Bimei Wang et al.",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "film2world-reconstructing-worlds-from-edited-films-through-semantic-and-geometri",
+      "arxiv_id": "2612.16144",
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "abstract": "Film editing breaks continuous camera motion, visual overlap, and complete scene coverage, making conventional 3D reconstruction difficult. However, films do not skip information at random. Through shot selection, editing, and narrative, they deliberately organize limited observations, allowing viewers to understand space and events even without the full image. Reconstructing this space requires semantic interpretation alongside geometric inference.\n  We present Film2World, a framework in which semantic world modeling and geometric reconstruction guide each other to build a shared world of scene geometry, human motion, and cameras from films. A vision-language model (VLM) builds an initial programmable world through rendering and comparison, using per-shot camera trajectories and intrinsics from geometric reconstruction. Two complementary paths connect this world with image evidence. The object-based path uses shared object identities to select shots for incremental joint reconstruction and verify their alignment. The setting-based path binds structural directions in the images to the shared world, providing constraints on camera orientation. These geometric measurements restrict subsequent VLM refinement to unconstrained camera degrees of freedom, preserving measured intra-group camera relationships by construction. Aligned point clouds provide observed detail, while incremental video inpainting fills gaps and integrates the 3D points into the shared world. Evaluation against film observations and real filming locations demonstrates coherent recovery of geometry and spatial relationships.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16144",
+      "code": "",
+      "notes": "",
+      "authors": "Yijiang Liu, Jie Fan, Takehiko Nagakura",
+      "tags": {
+        "topic": "MLLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "epiparamagent-automating-systematic-reviews-of-epidemiological-parameters",
+      "arxiv_id": "2612.16120",
+      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+      "abstract": "Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human intervention. Evaluated on 22 published systematic reviews of COVID-19 and mpox, collectively comprising 12,758 records, EpiParamAgent completed each review workflow within hours, while producing parameter estimates that closely matched those reported in the source reviews. For COVID-19, the mean absolute errors were 0.19 days for serial interval, 0.47 for reproduction number, and 0.54 percentage points for fatality rate; the corresponding errors for mpox were 1.20 days, 0.02, and 1.54 percentage points, respectively. EpiParamAgent identified most studies included in the source reviews while substantially reducing screening workload, and parameter estimates improved further when it was supplied with the source-review study sets. Together, these findings indicate that LLM-based agents could enable timely, continuously updated evidence synthesis while allowing experts to focus on domain-specific judgment, interpretation, and validation.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16120",
+      "code": "",
+      "notes": "",
+      "authors": "Haoyang Yan, Zengyang Shao, Yuan Bai, Dong Li, Guanhua Chen et al.",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "cupa-direct-uplift-learning-with-llm-counterfactual-profiles-for-advertiser-reba",
+      "arxiv_id": "2612.16098",
+      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+      "abstract": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-facing promotions such as coupons, discounts, and cashback. In contrast, we study a less-explored advertiser-side incentive setting, where an advertising platform encourages advertisers to adopt budget-increase recommendations through pop-up reminders and conditional rebates on advertising expenditure. The resulting decision requires identifying advertisers whose adoption is genuinely increased by the incentive, rather than those who would adopt naturally, despite sparse outcomes and absent counterfactual feedback. We propose CUPA, an LLM-augmented uplift learning framework. CUPA introduces a direct post-incentive response-uplift decomposition, which jointly predicts the adoption probability under incentive and the conditional average treatment effect through separate response and uplift heads. This parameterization makes uplift an explicit learning target rather than a noisy difference between independently estimated potential outcomes. To supervise the otherwise unobserved uplift, we use an LLM to reason about each advertiser under incentivized and non-incentivized scenarios and construct paired counterfactual response profiles. We further refine the LLM-induced pairwise preferences using factual residuals from a cross-fitted doubly robust score, producing dense yet behaviorally grounded supervision for the uplift head. We evaluate CUPA on 1,074,601 industrial advertiser-incentive records and further validate it on IHDP, a semi-synthetic benchmark with ground-truth treatment effects. CUPA consistently outperforms baselines on industrial uplift prioritization and achieves the best treatment-effect estimation and ranking among compared methods on IHDP.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16098",
+      "code": "",
+      "notes": "",
+      "authors": "Ke Chen, Kai Wang, Boning Xu, Yi Mao, Xin Zhu et al.",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "the-answer-lies-within-inferring-hidden-physics-from-a-world-model-s-own-jacobia",
+      "arxiv_id": "2612.16033",
+      "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+      "abstract": "Latent world models plan by predicting action outcomes, but in a new environment, physical properties such as mass and friction cannot be read from images, and predictions degrade. Existing adaptation methods can raise planning success without reliably using evidence from the current environment. We ask what a world model lacks. Analyzing trained models, we find that it lacks conditions, not laws: adjusting only the environment condition of a frozen predictor is comparable to retraining it and recovers the error reduction obtained with the true physical parameters, and the model's own local response to the condition indicates how to correct it. JaCA uses the model's Jacobian with respect to an environment latent to turn each prediction residual into a linear constraint, aggregates the constraints into a closed-form Gaussian estimate, and conditions the full nonlinear predictor on it. Training through this inference shapes the model's sensitivities for identification, without a separate context encoder or physical labels. The resulting adaptation is order-invariant and improves as evidence accumulates. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA reaches mean planning success of 58.2% and 60.5% with two and four interactions, exceeding the strongest baseline by 7.9 and 9.6 points, respectively. With four interactions on Reacher, it recovers 96.6% of the prediction gain available with known physics.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16033",
+      "code": "",
+      "notes": "",
+      "authors": "Chenxu Zhang, Yirui Yuan, Chenyang Zheng, Wolin Liang, Chen Li et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Image"
+      }
+    },
+    {
+      "id": "edge-expert-vla-efficient-multi-view-integration-for-vision-language-action-mode",
+      "arxiv_id": "2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "abstract": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.15996",
+      "code": "",
+      "notes": "",
+      "authors": "Sohyun An, Jieyu Lin, Anxhelo Diko, Ziyun Li, Vikas Natesh et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "memo-memory-guided-error-momentum-for-prompt-optimization-in-long-context-reason",
+      "arxiv_id": "2612.15968",
+      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+      "abstract": "While automatic prompt optimization (APO) provides a powerful framework for test-time learning, extending it to long-context reasoning (LCR) introduces new optimization challenges. The substantially increased context length makes joint reflection over large batches impractical, forcing existing approaches to rely on single-example updates that can introduce substantial optimization noise. To address this challenge, we propose MEMO (Memory-Guided Error Momentum), a framework that accumulates textual feedback from individual reflections through an error-frequency memory unit. MEMO aggregates error signals across iterations and incorporates them into subsequent reflections as prior knowledge, enabling single-example reflections to capture recurring error patterns without jointly processing multiple long-context samples. In addition, MEMO tracks error frequencies and suppresses stochastic noise by triggering prompt updates only when recurring errors exceed a predefined frequency threshold. Together, these designs resemble momentum in gradient-based optimization by leveraging accumulated historical signals to suppress sample-specific noise, enabling more effective and context-efficient optimization. Experiments on the LCR benchmark Oolong demonstrate that MEMO consistently outperforms existing APO methods across different backbone models, yielding average improvements ranging from 1% to 4%. Ablation studies and case analyses further validate the effectiveness of MEMO key components.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.15968",
+      "code": "",
+      "notes": "",
+      "authors": "Hang Li, Yichi Zhang, Chenyang Zhu, Anoop Kumar, Daben Liu",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "agentic-skill-attribution-via-causal-graph-discovery",
+      "arxiv_id": "2612.15898",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "abstract": "As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15898",
+      "code": "",
+      "notes": "",
+      "authors": "Yuzhu Mao, Liang Zhao",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "screening-and-monitoring-ai-agents-in-a-permissionless-market-evidence-from-two-",
+      "arxiv_id": "2612.15892",
+      "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+      "abstract": "ERC-8004 lets anyone register an AI agent on a public blockchain and publish a profile that advertises its services. The registry records what a seller claims. It does not record whether the service works. We study this permissionless market with two snapshots of the full registry on 13 blockchains, taken six days apart in August 2026. Of 32,602 listings that claim an agent protocol, 20.4% expose an endpoint that responds and 18.4% respond like an agent. We show that delivery is a property of the seller. We link listings into 819 seller groups through shared owners, profile links, profile templates and hosts. The ten largest groups hold 94% of claims, and 95% of claims share the majority outcome of their group. Machine-learning screens that look almost perfect when the same sellers appear in training and test data (PR-AUC 0.998) fall to 0.518 on unseen sellers. A screen built at the seller level ranks sellers well (PR-AUC 0.738 against a base rate of 0.300). Protocol declarations, profile storage and registration history carry this signal. Reputation and payment fields add nothing once these are known. The screen fails on the two largest sellers. They hold 70% of claims and deliver almost nothing, yet both receive high scores. Among profiles that passed validation in the first snapshot, 13.9% fail six days later behind an unchanged on-chain link. A learned monitor that appears to find almost twice as many failures as a simple rule loses its advantage once whole sellers are held out. We discuss what these results mean for screening, reputation and protocol design in markets for AI agents.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15892",
+      "code": "",
+      "notes": "",
+      "authors": "Rischan Mafrur, Muhammad Syafrudin, Ganjar Alfian",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "veritune-synthesis-driven-preference-alignment-for-llm-based-rtl-code-generation",
+      "arxiv_id": "2612.15841",
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "abstract": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15841",
+      "code": "",
+      "notes": "",
+      "authors": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
+      "tags": {
+        "topic": "LLM Reasoning & Planning",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "what-the-dom-forgets-provenance-relevance-and-browser-agent-security",
+      "arxiv_id": "2612.15715",
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "abstract": "Browser agents operate on browsers optimized around human limitations, despite facing very different constraints. Humans need browsers to be fast and highly interactive, and often struggle to make accurate security decisions from the single URL presented in the address bar. As a result, browsers discard enormous amounts of information that is too costly or confusing for human users, including which actors created or edited which elements in the page. The different trade-offs faced by agentic browsers make it practical to track this per-element edit history and use it to make better security and privacy decisions.\n  We propose ProvDOM, an agent-optimized system for improving agentic security in two steps. First, ProvDOM tracks which actors (i.e., script origins) created and edited each element on the page. This is achieved by instrumenting the browser's execution runtime, and so is transparent to the webpage. Second, a task-conditioned relevance scorer identifies which page content the user's task needs, so that irrelevant content can be filtered out before it reaches the agent.\n  We then demonstrate that ProvDOM protects against attacks that current systems fail to defend against. We define a category of attack we call In-Page State Forgery, in which an attacker rewrites task-relevant portions of the page to alter an agent's decision-making, exploiting multi-principal composition against agents fed a representation built for humans. ProvDOM records which actors created or modified each element, hence it can identify when a third-party script directly edits first-party content. Across four attacks on WebArena-Verified shopping tasks, our strongest enforcement policy reduces attack success from 72.7-96.4% without a defense, to at most 10.5%, while keeping benign task success at 79.2% (84.7% undefended).",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15715",
+      "code": "",
+      "notes": "",
+      "authors": "Hyejun Jeong, Peter Snyder, Yan Zhu, Hamed Haddadi, Ali Shahin Shamsabadi",
+      "tags": {
+        "topic": "Agent in Digital World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "chebi2logic-natural-language-to-logic-translation-for-chemical-classification",
+      "arxiv_id": "2612.15625",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "abstract": "Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical definitions. As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP with gringo syntax.\n  The result is a classification system that is by design modular (auxiliary predicates are automatically generated and shared across definitions) and platform-independent (the definitions come in a standardized syntax which can be parsed by various tools). Besides classification, the definitions can also be used to verify ontological relations directly and identify new relations.\n  We evaluate ChEBI2Logic on 367 ChEBI classes using different LLMs. Among these models, Claude Opus 5.5 with gringo syntax achieves the strongest performance. In comparison to C3PO, a suite of LLM-generated Python classifiers, ChEBI2Logic achieves a higher F1 score (+17.4 pp macro F1 comparing the best individual runs, +5.4 pp comparing the ensembles). Our analysis identifies challenges for logic-based chemical classification. Overall, these results demonstrate the feasibility of natural language to logic translation for chemical classification.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15625",
+      "code": "",
+      "notes": "",
+      "authors": "Aditya Ganesh Khedekar, Simon Flügel, Till Mossakowski",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "diffo-differential-auditing-of-formalizations-of-code",
+      "arxiv_id": "2612.15219",
+      "title": "Diffo: Differential Auditing of Formalizations of Code",
+      "abstract": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which proved theorems rule out a discrepancy between the model and the original, derive five exhaustive, minimal reasons why proved theorems and a discrepancy can coexist (mechanized in Lean), and characterize what proofs, translators, and tests establish. We survey 279 public Lean repositories that formalize software and find that only 20 (7.2%) run the original and an executable model on shared inputs. Existing checks fail outside the inputs or definitions their authors chose. We present Diffo, which audits a finished formalization of an original in any language by pairing every executable Lean definition (including every copy) with its counterpart, validating test harnesses against silent agreement, running property-based differential testing, and classifying discrepancies against proved theorems. Across 34 public Lean models, Diffo finds 148 distinct errors in 19 repositories (138 in models and 10 across six originals, spanning all five reasons). We reported 144 of them, and maintainers have fixed 37 and confirmed six more so far.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15219",
+      "code": "https://github.com/pae-labs/Diffo",
+      "notes": "",
+      "authors": "Yifeng He, Yinzhe Zhao, Hao Chen",
+      "tags": {
+        "topic": "AI for Math",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "bernhard-riemann-the-imprecise-probabilist",
+      "arxiv_id": "2612.15215",
+      "title": "Bernhard Riemann, the Imprecise Probabilist",
+      "abstract": "In the spirit of Broughan's work, we establish a new equivalent formulation of the Riemann Hypothesis within the theory of imprecise probabilities. We construct a statistical experiment in which the aim is to estimate the probability of success under a different input distribution from the one used to collect the observations, given a convex set of plausible population distributions, called a credal set. We know neither which of these distributions describes the population, nor the response function governing the probability of success; nevertheless, a single procedure can estimate this probability with arbitrarily small expected absolute error, for each distribution in the credal set. For any prescribed accuracy, a common sample size suffices for all admissible response functions, although it may vary across the credal set. This guarantee can be extended uniformly across the entire credal set if and only if the Riemann Hypothesis holds. For more general families of population distributions, we characterise when such uniform guarantees are possible and determine exactly how much estimation error, if any, remains unavoidable even with arbitrarily many observations. The equivalence and its principal supporting results are formally verified in Lean, without additional mathematical axioms.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-09",
+      "link": "https://arxiv.org/abs/2612.15215",
+      "code": "",
+      "notes": "",
+      "authors": "Michele Caprio",
+      "tags": {
+        "topic": "AI for Math",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "coact-contact-grounded-human-scene-interaction-synthesis-with-agent-guidance",
+      "arxiv_id": "2612.17010",
+      "title": "CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance",
+      "abstract": "Human-scene interaction synthesis involves both higher-level semantic action planning while also coordinating finer-grained body motion within the 3D scene. We present CoAct, an agent-guided approach that couples high-level interaction planning with geometric motion refinement through explicit, revisable 3D contact plans. An agent uses action semantics and scene context to propose initial 3D contact plans, which translate interaction strategy into spatio-temporal constraints between relevant body parts and target scene locations. To realize these plans with more realistic motion, we use a video model prior to provide natural motion from which we can revise the contact plan. The revised contact plan then guides the optimization of the human motion, improving geometric consistency with the 3D scene while preserving the generated movements. Experiments across diverse real-world 3D scenes demonstrate that our approach significantly outperforms existing baselines in semantic alignment and motion naturalness, supporting complex, multi-stage interactions beyond predefined action categories. In our user study, CoAct receives over 94% of pairwise preferences across text following, physical plausibility, and overall motion quality.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.17010",
+      "code": "",
+      "notes": "",
+      "authors": "Xinyi Zhang, Lei Li, Angela Dai",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "propagation-of-chaos-for-normalized-gaussian-attention-noncompact-laws-and-joint",
+      "arxiv_id": "2612.16942",
+      "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits",
+      "abstract": "We study propagation of chaos for normalized Gaussian attention on R^d in discrete and continuous time. For initial laws with finite first moment, we prove global well-posedness, quantitative Wasserstein stability, and fixed-bandwidth propagation of chaos. We give sharp empirical approximation bounds in truncated Wasserstein distances for laws with bounded first moment.\n  We obtain quantitative propagation of chaos in joint limits where particle number, inverse temperature, and time may grow. Admissible inverse-temperature ranges depend on the initial law and improve for compactly supported and Gaussian laws, certain orthogonal products, and Gaussian mixtures. Results include uniform-in-time convergence for compactly supported laws at fixed bandwidth and for products of uniform laws on positive-dimensional spheres at logarithmic inverse temperatures. For Gaussian laws, we obtain convergence on polynomially growing time intervals and uniform-in-time convergence of the maximum coupled trajectory error under explicit conditions.\n  For atomic, mixed, and singular continuous initial laws, propagation of chaos holds on bounded rescaled time intervals for arbitrary vanishing bandwidths. Conversely, for every such initial law, the maximum particle displacement vanishes in mean and almost surely when inverse temperature grows sufficiently rapidly relative to particle number. We give dimension-dependent conditions for failure of chaos for Gaussian and spherical laws.\n  For empirical Bayes estimation, we prove quantitative reconstruction and posterior-mean bounds for Gaussian priors with arbitrary covariance. We construct data-dependent stopping rules and determine optimal orders of reconstruction error and excess squared risk among common scalar stopping rules for positive-definite anisotropic and intermediate-rank priors, including dependence on the admissible stopping horizon.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16942",
+      "code": "",
+      "notes": "",
+      "authors": "Soumya Ganguly, Anirvan M. Sengupta",
+      "tags": {
+        "topic": "AI for Math",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "miracle-a-benchmark-for-robot-imitation-from-actionless-demonstrations-under-emb",
+      "arxiv_id": "2612.16936",
+      "title": "MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift",
+      "abstract": "Imitation from observation allows a robot to learn from demonstrations without expert actions or task rewards, even when recorded with a different body. Existing evaluations offer limited insight into such embodiment shift: learning in the same embodiment does not test it, while severe transfer can leave the tested methods near the performance floor. We introduce MIRACLE, an imitation-from-observation benchmark that shares actionless demonstrations across target embodiments with different control interfaces, and spans tasks with different interaction requirements and graded initial-state shifts. Across task-embodiment pairs, how well an evaluated method performs depends on the task and body, and a result on one pair offers limited guidance for another. Nominal scores also become less informative as initial states deviate from the demonstrations. MIRACLE-Real deploys policies trained in a calibrated point-mass simulation zero-shot on a Franka arm. Across 600 physical trials, simulated performance transfers to contact-free reaching but becomes less reliable for object interaction, with checkpoints scoring 1.00 in simulation achieving physical scores from 0.00 to 0.70. Replaying measured resets and actions in simulation points to mismatched object orientation and contact as potential causes. MIRACLE thus provides a testbed for developing imitation-from-observation methods whose performance persists across tasks, bodies, initial states, and hardware.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16936",
+      "code": "https://github.com/Alonso94/MIRACLE",
+      "notes": "",
+      "authors": "Ali Younes, Vignesh Prasad, Davide Tateo, Georgia Chalvatzaki",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "adaptive-arbitration-in-command-space-for-target-following-under-passability-mis",
+      "arxiv_id": "2612.16210",
+      "title": "Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch",
+      "abstract": "A legged robot following a person through clutter may encounter passages that the person can traverse but the robot cannot safely negotiate. This passability mismatch creates conflicts between target recovery and obstacle clearance. We propose an adaptive arbitration framework in command space that coordinates analytic forward-yaw following and pretrained lateral avoidance proposals. A learned arbitration gate adjusts their relative authority based on risk while keeping both experts and the locomotion policy fixed, concentrating learning on behavioral coordination. On the held-out evaluation, the method achieves 95.3% task success at 0.60 m/s, 20% above the maximum training speed. With onboard target detection and stereo depth, it succeeds in 37 of 40 hardware trials across staggered-row and sharp-turn corridors. Comparisons with additive fusion, fixed authority, and monolithic proximal policy optimization (PPO) support the value of context-dependent authority allocation in the tested conditions.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16210",
+      "code": "",
+      "notes": "",
+      "authors": "Xiaoyi Hu, Guoan Liu, Wenbo Ma, Yufei Li, Li Fan",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "oncue-reusing-a-humanoid-whole-body-policy-for-precision-manipulation",
+      "arxiv_id": "2612.16075",
+      "title": "OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation",
+      "abstract": "Whole-body controllers keep humanoids balanced, but adapting them to precision manipulation typically requires retraining. Retraining lower bodies or learning task-specific residuals is costly and range-limited, whereas directly overriding arm joints alters encoder feedback to the base policy and triggers arm-body conflict. We present OnCue, a deployment-time method that reuses a fixed whole-body policy alongside an independent arm controller and optional torso support. OnCue predicts the command-induced joint motion with a causal joint-response model and subtracts it from measured joint positions and velocities, leaving physical IMU feedback untouched. To catch unstable response times before deployment, we also introduce a local stability screen. Without retraining the base policy, OnCue enables a physical humanoid to pocket 18 of 24 long cut shots using only onboard sensing; across three additional simulated tasks, it completes every trial reliably where naive overriding routinely fails and matches lower-body retraining on drawing. These results enable practical policy reuse for precision tasks.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16075",
+      "code": "",
+      "notes": "",
+      "authors": "Keqi Zhu, Zhengyao Wang, Zixuan Li, Chenhan Xiong, Haoyang Li et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Multimodal"
+      }
+    },
+    {
+      "id": "when-does-tracking-error-matter-in-umi-an-empirical-study-of-pose-noise-and-mani",
+      "arxiv_id": "2612.16040",
+      "title": "When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance",
+      "abstract": "Data quality is critical to robot learning, encompassing acquisition quality and scene, object, and trajectory diversity. Previous studies primarily focus on increasing data diversity and selecting informative demonstrations, while intrinsic sensing quality remains less explored, with exceptions such as Robo-Fisheye's investigation of camera selection. In this work, we evaluate pose-tracker errors and their effects on policy learning. To this end, we mount multiple pose trackers in robot-end-effector and handheld configurations to simultaneously record the same motions and develop metrics to evaluate tracking accuracy. Building on this evaluation, we systematically investigate how trajectory noise affects task performance. Extensive experiments reveal three findings: (1) All evaluated trackers exhibit non-negligible error relative to the robot reference, with higher motion speeds increasing tracking errors. The HTC VIVE Ultimate Tracker achieves the highest overall accuracy in our evaluation. (2) Policies are robust within a limited noise range, and mild noise can improve task performance in some cases. Specifically, performance degradation is less than 10 % when relative pose noise is below 4.5 mm in translation and 0.7 degrees in rotation, or absolute pose noise is below 17 mm and 3 degrees, respectively. (3) Incorporating clean teleoperation data with two-stage training strategy can mitigate performance degradation caused by noisy tracjectory. Project page: https://lihongcs.github.io/robopose/.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16040",
+      "code": "",
+      "notes": "",
+      "authors": "Hong Li, Yue Xu, Yankang Dong, Yujun Shen, Nan Xue et al.",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Benchmark",
+        "modality": "Multimodal"
+      }
     }
   ]
 }
