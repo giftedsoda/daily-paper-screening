@@ -397879,6 +397879,60 @@
         "category": "Benchmark",
         "modality": "Multimodal"
       }
+    },
+    {
+      "id": "recoverability-and-intervention-timing-when-ai-capabilities-outpace-oversight",
+      "arxiv_id": "2612.16820",
+      "title": "Recoverability and Intervention Timing When AI Capabilities Outpace Oversight",
+      "abstract": "We prove two results about an operator's ability to shut down an autonomous system. First, under bounded rates and terminal regularity, we fix a physical state and compare optimal population survival with survival when the system is already off. Up to a quadratic remainder, the shortfall equals the time remaining multiplied by the smallest terminal excess hazard among the available responses. A positive coefficient puts the benchmark beyond reach sufficiently near the horizon, even for an operator with full information. Second, we decompose the survival cost of requesting a stop instead of executing it immediately into two signed contributions. The first measures excess exposure during the wait. The second measures the change in subsequent survival if command authority fails. The identity requires shared physical dynamics in the pending and off modes and state-preserving command transitions. We establish these results in a finite-state Markov model of artificial intelligence and oversight. In a synthetic deployment beginning in 2028, a request after nine years of expansion costs 4.76 percentage points of survival through 2100 relative to immediate execution. A policy trained by reinforcement learning gains 0.05 points over fixed protection when both can act at deployment. Comparing intervention at deployment with nine years of mandatory expansion gives 5.38 points for the separately trained policies and 5.34 points for fixed protection. These figures illustrate the model under specified rates.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16820",
+      "code": "",
+      "notes": "",
+      "authors": "Duc Trung Hoang",
+      "tags": {
+        "topic": "Agent in Physical World",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "orbit-averaged-gradients-for-neuro-symbolic-learning-under-reward-symmetry",
+      "arxiv_id": "2612.16741",
+      "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+      "abstract": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is intractable. When relabeling concept values leaves the symbolic program's answer unchanged, we can reuse that answer across the relabelings. These relabelings connect concept assignments into an orbit. OrbitA averages their scores, the gradients of their log probabilities, with model-probability weights. Exact averaging is a Rao--Blackwellization: conditioning on the orbit preserves the expected reward-weighted score and removes its within-orbit variance. The average requires no additional program evaluations; we machine-check these exact properties in Lean~4. The practical estimator approximates this average with $M$ sampled relabelings. For a fixed sampled assignment, it can be biased at finite $M$ and is consistent as $M$ grows. On Hamiltonicity, whose reward is decided by an NP-complete solver call, OrbitA reaches $0.88$ and $0.93$ accuracy with $16\\times$ and $4\\times$ fewer solver calls, respectively, versus $0.80$ for the leave-one-out sampling baseline (RLOO). On ten-vertex connectivity, it escapes (exceeds $0.7$ test accuracy) on $16$ of $16$ seeds using $K=16$ sampled assignments per input and update, versus RLOO's $10$ at $K=256$. On four-hop reachability, it escapes on $15$ of $16$ seeds at $K=64$, while the baselines escape on at most $2$ through $K=256$. Controls show that a large symmetry group alone does not ensure a learning advantage.",
+      "venue": "AAAI 2027",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16741",
+      "code": "",
+      "notes": "",
+      "authors": "Fernando Zhapa-Camacho, Robert Hoehndorf",
+      "tags": {
+        "topic": "AI for Math",
+        "category": "Method",
+        "modality": "Text"
+      }
+    },
+    {
+      "id": "a-new-fuzzy-local-regression-model-for-multivariate-electricity-load-forecasting",
+      "arxiv_id": "2612.16734",
+      "title": "A New Fuzzy Local Regression Model for Multivariate Electricity Load Forecasting Across Multiple Horizons",
+      "abstract": "Hourly electricity-load forecasting requires recent demand, recurring calendar structure, and external information aligned to forecast issuance. This study develops a horizon-specific Takagi-Sugeno fuzzy regression with seven antecedent inputs, including load lags, weekend features, and external predictors (temperature, squared temperature, and lagged wholesale price). Local ridge regressions are fitted independently with squared-membership weights and combined using unsquared memberships. Three expanding-window folds in 2023 select the regularization parameter. A retrospective 2024 evaluation compares the proposed model with 14 benchmarks across Belgium, France, Germany, Norway, and Spain at lead times of 1, 7, and 22 hours. The proposed model has the lowest mean MAE relative to the weekly naive benchmark (0.36036 versus 0.36102 for ridge) and lower one-hour MAE than ridge in every country. Ridge performs best on aggregate MSE, RMSE, and QLIKE. Weekly-block paired intervals include zero for comparisons with both the original and matched ridge models. Conditional errors, predictor-group shifts, and historical-terminal comparisons characterize lead-dependent behaviour. The one-hour-ahead results motivate further evaluation of fuzzy local regression. Future studies should assess whether the one-hour gains persist and whether the method improves forecast accuracy across horizons relative to ridge regression fitted on the same predictors.",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-10",
+      "link": "https://arxiv.org/abs/2612.16734",
+      "code": "",
+      "notes": "",
+      "authors": "Shafqat Iqbal",
+      "tags": {
+        "topic": "AI for Science",
+        "category": "Method",
+        "modality": ""
+      }
     }
   ]
 }
